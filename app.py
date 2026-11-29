@@ -1,3 +1,57 @@
+November 29, 2026
+
+U.S. Embassy and Consulates in China  
+Nonimmigrant Visa Section
+
+**Re: Request for Expedited H-1B Visa Appointment – Yibo Li**
+
+Dear Consular Officer:
+
+I am writing in support of Mr. Yibo Li's request for an expedited H-1B visa appointment due to critical and time-sensitive business and regulatory obligations at Goldman Sachs. Mr. Li's timely return to the United States is essential to supporting several significant regulatory initiatives and year-end risk reporting obligations. His presence in our New York office is required no later than January 4, 2027.
+
+Mr. Li is a Vice President within Goldman Sachs' Model Risk Management division, responsible for independent model validation, regulatory deliverables, and firmwide risk reporting. I serve as one of his supervisors and have direct knowledge of his responsibilities and the importance of his continued involvement in these activities.
+
+**Critical Regulatory Obligations and Capital Requirements**
+
+Goldman Sachs, as a global systemically important financial institution, is subject to stringent regulatory capital and risk management requirements across multiple jurisdictions. The firm is currently undertaking several critical initiatives associated with Basel III Finalization, including the implementation of regulatory capital models under the UK Prudential Regulation Authority (PRA) framework, which takes effect on January 1, 2027.
+
+Mr. Li's team is supporting the implementation of Standardized Approach Credit Valuation Adjustment (SA-CVA) models, preparations for regulatory submissions of Fundamental Review of the Trading Book (FRTB) Internal Model Approach models beginning in January 2027, and time-sensitive deliverables associated with the Federal Reserve's supervisory requirements.
+
+Evolving regulatory requirements and timelines throughout 2026 have created significant execution pressures. Any disruption to these activities could adversely affect the firm's ability to meet regulatory commitments, obtain necessary supervisory approvals, and support the accurate and timely calculation of regulatory capital, potentially resulting in significant regulatory and financial consequences.
+
+**Year-End Risk Reporting and Board Oversight**
+
+Mr. Li also plays an important role in preparing firmwide model risk reporting for Goldman Sachs' Board Risk Committee. Immediately following the 2026 year-end, the firm must undertake time-sensitive risk assessment and reporting activities to support senior management and Board-level oversight.
+
+A delay in his return could materially disrupt the preparation, review, and timely delivery of these critical governance materials, adversely affecting the firm's year-end risk reporting process.
+
+**Specialized Expertise and Operational Necessity**
+
+Mr. Li has approximately four and a half years of experience within Goldman Sachs' Model Risk Management division, in addition to prior experience in complex financial securities valuation at Deloitte. He holds both the Chartered Financial Analyst (CFA) and Financial Risk Manager (FRM) professional designations.
+
+Given his specialized technical expertise, institutional knowledge, and familiarity with the firm's regulatory and governance processes, reallocating his responsibilities at this critical juncture would be particularly challenging.
+
+Furthermore, Goldman Sachs maintains stringent information security and cross-border working restrictions that prohibit Mr. Li from performing his work remotely while physically present in mainland China. Consequently, remote working is not a viable alternative to his timely return to the United States.
+
+Considering the convergence of these regulatory deadlines, year-end reporting obligations, and operational constraints, a prolonged absence could expose Goldman Sachs to significant regulatory, financial, and operational risks.
+
+I respectfully request your consideration of an expedited H-1B visa appointment in December 2026 to facilitate Mr. Li's timely return to the United States and ensure continuity of these critical business activities.
+
+Please feel free to contact me should you require any additional information.
+
+Sincerely,
+
+Hui Wang  
+Senior Vice President  
+Model Risk Management  
+Goldman Sachs  
+Telephone: +1 (517) 896-2591  
+Email: [Corporate Email Address]
+
+[Signature]
+
+
+
 Hi Team,
 
 Thank you for looping in Catherine and confirming where to find the I-129.
