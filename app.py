@@ -1,4 +1,14 @@
 Recipient Name	Consular Officer
+Recipient Company	U.S. Embassy and Consulates in China
+Recipient Address	No. 55 An Jia Lou Road, Chaoyang District
+State	Beijing
+City	Beijing
+Postal Code	100600
+Country (if applicable)	China
+
+
+
+Recipient Name	Consular Officer
 Recipient Company	U.S. Consulate General Shenyang
 Recipient Address	No. 52 14th Wei Road, Heping District
 State	Liaoning
