@@ -1,3 +1,12 @@
+Recipient Name	Consular Officer
+Recipient Company	U.S. Consulate General Shenyang
+Recipient Address	No. 52 14th Wei Road, Heping District
+State	Liaoning
+City	Shenyang
+Postal Code	110003
+Country (if applicable)	China
+
+
 November 29, 2026
 
 U.S. Embassy and Consulates in China  
