@@ -1,3 +1,31 @@
+* FRTB-SA: Validation is nearing completion for the 2027 scope, with the six core SBM models at the approval stage. Findings and a remaining mortgage-related issue are being addressed.
+* FRTB-IMA: Additional default risk charge validation is proposed for Q2 2027 following PRA questions; mortgage model validation is nearly complete.
+* FRB: Focus is shifting toward FRB implementation, with developer progress and validation scope for PLAT and backtesting changes still to be confirmed.
+
+This reflects Sergei’s reported status; it does not assume the targeted approvals have since been completed.
+
+
+Sergei’s FRTB validation updates
+
+* FRTB-SA – SBM models: The six Sensitivities-Based Method models are at the MRM approval stage for GSI, GSB and a Brazilian entity. New Severity 2 findings cover index exposures, sensitivity stability and tenor alignment. One GSI mortgage-related issue remains: pricing problems in certain underlying indices can produce large, inaccurate sensitivities. The team is determining how to address it.
+* FRTB-SA – remaining work: The aggregator and residual risk charge validations were targeted for completion by November 30; completion was not confirmed on the call. The current approval covers the 2027 standardized-approach scope. Additional GSI validation may be needed ahead of 2028 if the scope changes as IMA is introduced, although testing has already covered the broader population. Brazil will also need monitoring because its rules do not permit the alternative credit-vega sensitivity used elsewhere; there is currently no relevant Brazilian exposure.
+* FRTB-IMA – default risk charge: The PRA exam raised questions about outstanding findings from the validation two years ago, the use of spread-implied ratings and the geographic granularity of the factor model. Sergei plans to recommend additional validation through the current annual review, preferably in Q2 2027 rather than Q1 to manage workload. That timing is a proposal, not a confirmed deadline.
+* FRTB-IMA – mortgage model: Validation is close to completion, pending Strats’ acceptance of a finding.
+* FRB / PLAT and backtesting: Sergei needs to confirm what developers have actually completed or re-approved for the P&L attribution test (PLAT). Discussions have also started on changes to how PLAT and backtesting treat data components. MRM expects to validate those changes, but the scope and whether they sit under the IMCC or PLAT model remain to be determined.
+
+These reflect the status reported on the call, rather than independently confirmed completions.
+
+
+
+
+
+
+
+
+
+
+
+
 Recipient Name	Consular Officer
 Recipient Company	U.S. Embassy and Consulates in China
 Recipient Address	No. 55 An Jia Lou Road, Chaoyang District
