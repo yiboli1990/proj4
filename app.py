@@ -1,3 +1,33 @@
+AI Model Validation Activities
+
+* MRM rejected GSCode (Engineering, Tier 2), used to generate software documentation from code repositories, due to inadequate performance relative to MRM’s Claude Code benchmark.
+    * MRM’s independent testing found that GSCode underperformed the benchmark across all quantitative metrics covering accuracy, comprehensiveness and usefulness of generated documentation. Testing also identified limitations in code coverage and reliability, particularly for C++ and repositories containing multiple programming languages.
+    * Developers will turn off the model in production, close the associated waiver and submit a new model for MRM review. MRM will raise findings to document the initial validation, including a remediated high-severity finding.
+
+MRM approved:
+
+* Vulcan-MNPI (The Core Eng, Tier 2), used to identify potential inappropriate sharing of material non-public information (MNPI) in e-communications.
+    * The model replaces the previous rule-based surveillance, improving detection capabilities and reducing false-positive alerts.
+    * Medium-severity findings remaining outstanding relate to model robustness, enhancements to model testing and ongoing monitoring, and refinement of AI prompts.
+* Marquee AI Agent (GBM Public, Tier 2), which leverages an agentic architecture to retrieve and synthesize information to respond to internal and external client queries on market research, trading commentary and market data.
+    * Three medium-severity findings remain outstanding relating to model change controls, validation of final contents and alignment of Restricted Trading List controls with Compliance requirements.
+* Printing Surveillance (The Core Eng, Tier 2), an LLM-based surveillance model used by Market Surveillance Compliance to identify potentially fictitious trade execution claims in electronic communications.
+    * Initial coverage is limited to English-language Bloomberg blast communications relating to Municipal Bonds. The model checks execution claims against internal transaction data and generates alerts for human review.
+    * Two medium-severity findings remain outstanding relating to robustness against spelling variations and enhancements to ongoing monitoring.
+* Enhancements to Alamo Alert Agent (The Core Eng, Tier 3), which monitors alerts relating to the operational health of Compliance data pipelines, expanding its capabilities from summarizing alerts to autonomously closing benign alerts and escalating genuine issues for human review.
+    * The expanded scope resulted in an increase in risk classification from Tier 4 to Tier 3. Alamo handles approximately 400 alerts daily, with the agent providing root-cause analysis for escalated alerts.
+    * Two medium-severity findings remain outstanding relating to enhanced testing and ongoing monitoring.
+* Agentic Bar Raising (The Core Eng, Tier 2), used to assess agentic AI code against the firm’s existing Bar Raising standards, identify potential risks and recommend improvements.
+    * MRM’s independent testing demonstrated 96.7% groundedness against a 90% target and reported detection of 80% of planted defects, although limitations in the evaluation methodology may overstate defect-detection performance. The model is advisory, with all assessments subject to human review and existing AI governance approvals unchanged.
+    * Three medium-severity findings remain outstanding relating to prompt consistency and specification, defect-detection evaluation and performance thresholds, and model code change controls.
+
+I kept Vulcan-MNPI and Marquee substantively unchanged and used the three explicitly listed open findings for Agentic Bar Raising. Two points to verify before circulation: GSCode’s production shutdown and waiver closure are planned, not completed; and the reported 80% defect-detection result is subject to the evaluation limitation MRM identified.
+
+
+
+
+
+
 Synapse
 
 * AIRCC conditionally approved a 50-user beta of Synapse (Core Engineering), an agentic AI tool that connects to 28 firm platforms to help operational users investigate outages, analyze system logs and perform selected write operations using their existing entitlements.
