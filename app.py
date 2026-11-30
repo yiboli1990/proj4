@@ -1,3 +1,20 @@
+Synapse
+
+* AIRCC conditionally approved a 50-user beta of Synapse (Core Engineering), an agentic AI tool that connects to 28 firm platforms to help operational users investigate outages, analyze system logs and perform selected write operations using their existing entitlements.
+    * Pre-go-live condition: Complete ARR/ORR. Tech Risk review must also be completed before the beta begins.
+    * Follow-up: Return to AIRCC with beta evaluation results and any proposed expansion.
+
+TEBS AI
+
+* AIRCC approved TEBS AI (Tier 2), which extracts encumbrance inputs and minimum trading terms from approximately 5,000 existing corporate loan credit agreements for a one-time backfill, addressing an FR 2052a liquidity reporting data defect and an Internal Audit action plan.
+    * Initial testing achieved over 97% accuracy for both use cases. Reduced loan-level manual review is subject to additional testing, with portfolio-level reasonableness checks retained.
+    * MRM validation and formal Tech Risk sign-off remain outstanding.
+
+I’ve treated Synapse and TEBS AI as the two models and left Synapse’s tier unspecified because it was not confirmed in the meeting materials provided.
+
+
+
+
 * FRTB-SA: Validation is nearing completion for the 2027 scope, with the six core SBM models at the approval stage. Findings and a remaining mortgage-related issue are being addressed.
 * FRTB-IMA: Additional default risk charge validation is proposed for Q2 2027 following PRA questions; mortgage model validation is nearly complete.
 * FRB: Focus is shifting toward FRB implementation, with developer progress and validation scope for PLAT and backtesting changes still to be confirmed.
