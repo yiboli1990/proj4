@@ -1,3 +1,10 @@
+- Reviewed the proposed changes to the Firmwide Policy on Model Control and supporting standards with MRCC, including transitioning Policy approval from BRC to ERC and revisions to model risk tiering, annual review and revalidation requirements.
+* Reviewed with MRCC proposed changes to the Firmwide Policy on Model Control and supporting standards, including transitioning Policy approval from BRC to ERC and streamlining risk tiering, annual review and revalidation requirements.
+* Centrally calculated and provided model risk inherent risk ratings (IRRs) to divisions using a consistent methodology based on model inventory and risk tiering information.
+* Completed validation of UK FRTB Standardized Approach models for both CVA and Market Risk.
+* Approved the first significant enhancement in seven years to the commodities pricing model, improving the capture of daily price movements in Power and Gas markets and establishing a consistent modeling framework across regions.
+
+
 AI Model Validation Activities
 
 * MRM rejected GSCode (Engineering, Tier 2), used to generate software documentation from code repositories, due to inadequate performance relative to MRM’s Claude Code benchmark.
