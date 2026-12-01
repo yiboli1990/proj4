@@ -1,3 +1,150 @@
+I’ve revisited our established AIRCC minutes approach, including Caroline’s feedback on the previous meeting minutes. For the December 1 meeting, I have focused on:
+
+* Preserving the chronological order of questions and responses.
+* Capturing substantive risk and governance discussions rather than presentation walkthroughs.
+* Distinguishing formal pre-go-live conditions and follow-ups from standard independent review requirements.
+* Reflecting the precise approval scope, particularly for AI Builder and the governance of individual solutions developed using the platform.
+* Keeping the CRO updates concise and consistent with your previous examples.
+
+There are two particularly important discussions in this meeting: the effectiveness of human oversight when SmartFIX generates uncertain outputs, and the application of SDLC and model governance requirements to solutions developed by knowledge workers using AI Builder.
+
+Firmwide AI Risk and Controls Council
+
+December 1, 2026 — Draft Meeting Minutes
+
+1) Materials: Firmwide AI Risk and Controls Council Pack dated December 1, 2026
+
+2) SmartFIX – Approval
+
+The presenter provided an overview of SmartFIX, an agentic AI solution designed to support FIX connectivity engineering activities within GBM Public, directing the Council to the materials distributed. SmartFIX supports three primary use cases: vendor coordination for product line enablement, FIX session configuration and customization, and responding to connectivity-related queries from Engineering, Sales and Coverage. The presenter clarified that the scope is limited to technical FIX connectivity following client onboarding and does not include KYC, account opening or trade execution.
+
+Decision: The Council conditionally approved SmartFIX, subject to completion of the pre-go-live conditions.
+
+Pre-Go-Live Conditions:
+
+* Finalize the accuracy requirements and obtain the applicable sign-off.
+* Complete the Architecture Review and Operational Readiness Review (ARR/ORR) processes, including addressing the concerns raised regarding the number of tools associated with the MCP server.
+* Consider enhancements to the human review process to highlight outputs with low confidence and direct reviewers’ attention to areas requiring additional verification.
+
+Follow-Up:
+
+* Review the number of tools associated with MCP servers across existing agentic AI use cases to assess the extent of similar architectural considerations.
+
+Key Discussion Points:
+
+* In response to questions regarding the role of the LLM and the potential impact of incorrect outputs, the presenter explained that SmartFIX interprets requests, coordinates vendor-related activities and proposes configuration changes, while the underlying actions are performed through deterministic code. Vendor communications are drafted by SmartFIX but reviewed and sent manually by users. The presenter noted that incorrect configurations would generally result in connectivity or message rejections, rather than incorrect trade execution.
+* In response to questions from the Council Chairperson regarding whether SmartFIX could modify trading risk limits or enable clients to trade unauthorized products, the presenter clarified that SmartFIX can only update FIX session settings within the scope of the existing client profile and request. SmartFIX does not have access to modify risk limits, credit limits or product permissions.
+* In response to questions regarding change management and regression testing for modifications to existing FIX configurations, the presenter explained that proposed changes would remain subject to the existing SDLC and independent script review processes. Changes proposed by SmartFIX must be reviewed by the user and separately approved by an authorized reviewer, who assesses whether the proposed changes are consistent with the original request.
+* In response to questions regarding how the code generated or executed by SmartFIX is constrained, the presenter clarified that SmartFIX selects from an existing library of predefined functions developed by subject matter experts and cannot generate free-form executable code. The LLM interprets structured requests and identifies the appropriate functions, with proposed configurations and associated tests remaining subject to existing independent review and approval requirements prior to production implementation.
+* The Council further discussed the distinction between SmartFIX and an AI solution used for electronic trading. It was clarified that SmartFIX facilitates the configuration of client connectivity to the firm’s trading systems and does not generate or execute trades.
+* In response to a question regarding the registration of the agent and MCP server, the presenter confirmed that these would be registered prior to production deployment. The proposed architecture includes a single MCP server with 97 tools.
+* In response to questions regarding the potential for the LLM to infer or hallucinate missing information in vendor responses, the presenter explained that deterministic checks are performed against existing system records to validate session details, product compatibility and consistency with the original request. The presenter also noted that downstream controls would reject messages that do not match the configured information and that proposed changes remain subject to human approval.
+* A Council member questioned whether human reviewers would be able to identify less apparent errors, such as incorrect account identifiers where multiple accounts have similar names. The presenter acknowledged that such errors remain possible and that similar risks exist within the current manual process. The Council discussed the potential for overreliance on AI-generated outputs and emphasized the importance of explicitly highlighting areas of uncertainty to direct reviewers’ attention to information requiring additional verification, rather than relying solely on general disclaimers or existing human approval processes.
+* A Council member raised concerns regarding the number of tools associated with a single MCP server, noting that a large number of available tools could adversely affect tool selection accuracy. The Council discussed whether the existing segregation of tools into sub-domains and the use of specialist agents could mitigate this risk. The Council Secretary noted that this should be addressed as part of the ARR/ORR processes, and the presenter agreed to engage with the relevant team to further assess the architecture.
+* In response to the earlier discussion regarding the effectiveness of human oversight, the presenter noted that confidence scores are already provided for proposed code changes and that similar mechanisms could be introduced for vendor-related workflows to highlight information requiring additional verification.
+* In response to a question regarding the accuracy achieved during testing and the expected performance requirements, it was noted that discussions with MRM were ongoing. The Council emphasized the importance of establishing appropriate accuracy requirements and highlighting low-confidence outputs for manual review. It was noted that finalizing the accuracy requirements and obtaining the applicable sign-off would be a pre-go-live condition.
+* Following the discussion regarding the number of tools associated with the MCP server, a Council member agreed to review the prevalence of similar architectures across existing agentic AI use cases. The Council Chairperson emphasized that the appropriate number of tools should be informed by evaluations rather than a prescribed numerical limit.
+* In response to a question regarding prompt injection risks associated with inbound vendor emails, the presenter noted that SmartFIX leverages existing firmwide guardrails rather than bespoke prompt injection controls. Further engagement with Tech Risk was noted to confirm the applicable controls.
+
+The Council Secretary noted that the Tech Risk review and MRM validation were both in progress and must be completed prior to go-live.
+
+3) AI Builder – Approval
+
+The presenter provided an overview of AI Builder, a governed agentic platform that enables knowledge workers to develop repeatable AI solutions using approved templates, data connectors, skills and chain-prompt agents, directing the Council to the materials distributed. Approval was sought for General Availability of the Summarization for Leadership Status Reporting work pattern across OneGS, GBM Change and Engineering, initially covering approximately 280 programs and 300 users.
+
+Decision: The Council conditionally approved AI Builder for the leadership status reporting work pattern, limited to read-only Jira and M365 connectors. Individual solutions developed using AI Builder must be registered and subject to applicable governance and approval requirements, including returning to AIRCC for review.
+
+Pre-Go-Live Condition:
+
+* Complete the outstanding pre-go-live testing and report the results back to the Council.
+
+Follow-Up:
+
+* Assess the need for a posting to the Firmwide Technology Risk Committee (FTRC).
+
+Key Discussion Points:
+
+* In response to a question regarding the sensitivity of data accessible through AI Builder, the presenter explained that the platform uses read-only Jira and M365 connectors and operates within users’ existing entitlements. The Council noted that these sources could contain highly sensitive information, including DP30 data, and discussed the importance of appropriate access controls and controls over the subsequent use and distribution of extracted information. The presenter confirmed that report generation, editing and distribution are subject to entitlement controls and that reports are not automatically distributed.
+* In response to questions from the Council Chairperson regarding the underlying data sources and intended users, the presenter explained that Jira provides program milestones, summaries and commentary, while M365 provides access to relevant documents, emails and other content within users’ existing entitlements. The initial rollout is intended for transformation and change managers across OneGS, GBM Change and Engineering, with approximately 300 users supporting 280 programs. Any proposed expansion to additional data sources would be brought back to AIRCC.
+* In response to questions regarding the differentiation between AI Builder and existing firmwide AI tools, the presenter explained that AI Builder enables users to generate structured leadership reports using predefined templates, with consistent formatting, section-specific prompts and evaluations of generated content. The Council discussed the efficiency and governance benefits of providing a standardized solution rather than requiring individual users to independently develop similar capabilities, as well as the potential reduction in manual errors.
+* In response to a question from the Council Chairperson regarding the number of available reporting templates, the presenter noted that there are approximately 20 templates and that the team is working with the relevant program teams to rationalize these.
+* In response to questions regarding how solutions developed by individual users can be made available to others, the presenter explained the distinction between solution designers and solution operators. Solution designers configure and evaluate solutions within the approved work pattern, while other entitled users can subsequently run approved solutions for their respective programs.
+* The Council Chairperson questioned whether solutions intended for repeated use by multiple users should instead be developed as Engineering-managed applications. The presenter explained that AI Builder is an Engineering-managed platform that enables knowledge workers to define solutions within a constrained environment, incorporating evaluations, governance controls and the firm’s agent control plane and runtime.
+* The Council discussed the distinction between personal productivity tools and applications developed by knowledge workers for broader use. The Council Chairperson emphasized that making user-developed solutions available to others introduces additional SDLC considerations and cautioned against bypassing existing application development and review requirements. The presenter noted that agent specifications and prompts would be registered and subject to applicable SDLC and AI governance requirements, including reviews of the underlying skills and data sources. The Council Chairperson further emphasized that reviews of individual components do not necessarily address the risks arising from how those components are combined into an application.
+* The Council also discussed the implications for model governance, including how individual solutions would be inventoried, evaluated and approved. A Council member highlighted that individual solutions may constitute separate models, requiring appropriate evaluations and governance, and distinguished AI Builder from existing shared AI capabilities such as DocAI. The Council acknowledged the potential benefits of enabling knowledge workers to develop shareable solutions, while noting that the associated governance framework would require further consideration. The potential need to engage FTRC was also discussed.
+* The presenter provided an overview of the pre-go-live testing and ongoing monitoring framework, distinguishing between evaluations of the AI Builder platform and evaluations of individual solutions. The presenter explained that solutions must achieve accuracy above 90% and consistency above 80% before promotion to production, with ongoing monitoring of these metrics and changes to prompts or templates subject to the existing release process.
+* In response to a question regarding the status of pre-go-live testing, the presenter confirmed that certain evaluations remained outstanding. The Council Secretary noted that completion of the outstanding testing and reporting of the results would be a pre-go-live condition. The Council Secretary also noted that the need for a posting to FTRC would be assessed as a separate follow-up.
+* In response to questions regarding the scope of the approval and whether individual solutions developed using the approved work pattern would require further AIRCC review, the presenter initially clarified that the approval request was limited to leadership status reporting using Jira and M365, with new work patterns and additional data sources to be brought back to AIRCC. Following further discussion, the Council clarified that approval of the AI Builder capability does not constitute approval of all solutions developed using the approved work pattern. Each individual solution must be registered as a use case and brought back to AIRCC for review, with applicable governance requirements determined based on its risk and categorization. The Council noted that this approach may be refined as further experience is gained.
+
+The Council Secretary noted that the Tech Risk review and Architecture Review had been completed, while the Operational Readiness Review and MRM validation remained in progress and must be completed prior to go-live.
+
+4) Administrative Items
+
+Approval of Document Conversion IR – Posting
+
+The Council Secretary informed the Council that the Council Chairpersons had approved Document Conversion IR offline on behalf of the Council. The use case was classified as Category 2 due to its use of an open-weight model. Following review by the relevant control-side teams, the use case was assessed to be low risk and therefore approved offline.
+
+Pre-go-live conditions and follow-up tracker
+
+I identified three pre-go-live conditions and one follow-up for SmartFIX, and one pre-go-live condition and one follow-up for AI Builder.
+
+Use case	Type	Action
+SmartFIX	Pre-go-live	Finalize accuracy requirements and obtain applicable sign-off.
+SmartFIX	Pre-go-live	Complete ARR/ORR, including addressing concerns regarding the number of tools associated with the MCP server.
+SmartFIX	Pre-go-live	Consider enhancements to human review to highlight low-confidence outputs requiring additional verification.
+SmartFIX	Follow-up	Review the number of tools associated with MCP servers across existing agentic AI use cases.
+AI Builder	Pre-go-live	Complete outstanding testing and report results back to the Council.
+AI Builder	Follow-up	Assess the need for a posting to FTRC.
+
+Suggested action owners
+
+Action	Suggested owner
+SmartFIX accuracy requirements	Olu Dehinsilu / Andy Snow
+SmartFIX ARR/ORR and MCP architecture	Olu Dehinsilu / Rahul Sharma
+SmartFIX low-confidence outputs	Olu Dehinsilu / Chris Churchman
+Firmwide MCP architecture review	Alexis Vassilakas
+AI Builder outstanding testing	Michael Lee / Akshay Lodha
+AI Builder FTRC posting assessment	AIRCC Secretariat / Alexis Vassilakas
+
+Alexis explicitly volunteered to undertake the firmwide MCP architecture review. The remaining ownership assignments are inferred from the discussion and should be confirmed.
+
+Important considerations in drafting the minutes
+
+There are several nuances that I have deliberately preserved.
+
+Topic	Treatment in the minutes
+SmartFIX accuracy	No specific accuracy threshold was confirmed during the meeting.
+SmartFIX human oversight	Caroline said to consider enhancements to highlight low-confidence outputs. I have retained that wording rather than making implementation of a specific technical solution mandatory.
+SmartFIX MCP architecture	Did not impose a 15–20 tool limit. Michael clarified that the appropriate number should be informed by evaluations.
+SmartFIX prompt injection	Recorded as a discussion point rather than an additional formal pre-go-live condition or follow-up.
+AI Builder approval scope	Approval of the platform and reporting work pattern does not automatically extend to individual solutions developed using the platform.
+AI Builder model governance	Did not conclude that every individual solution necessarily constitutes a separate model under the Model Control Policy. This was a concern raised during the discussion.
+AI Builder FTRC	The follow-up is to assess the need for a posting, not to obtain FTRC approval.
+Independent reviews	Recorded outstanding MRM, Tech Risk and operational readiness reviews separately from the explicitly designated AIRCC conditions, except where Caroline specifically designated ARR/ORR as a condition.
+
+I would particularly retain the last discussion bullet for AI Builder. The Council initially discussed approval at the work-pattern level, but ultimately agreed to a more restrictive approach requiring individual solutions to return to AIRCC. This is a material clarification of the approval scope.
+
+CRO AI Updates
+
+Following your latest CRO examples, I have kept these to one substantive bullet per model, describing the functionality and business purpose, followed by a consolidated validation status.
+
+AIRCC approved
+
+* SmartFIX (GBM Public), an agentic AI model that supports electronic client trading connectivity by automating vendor coordination, proposing FIX session configurations and customizations, and responding to connectivity-related queries, while retaining existing human approval and production change controls.
+* AI Builder, a governed agentic AI platform that enables knowledge workers to build repeatable solutions for leadership status reporting using standardized templates, chain-prompt agents and read-only Jira and M365 data connectors, initially supporting approximately 280 programs across OneGS, GBM Change and Engineering.
+
+Model validation is in progress for both models.
+
+I have intentionally omitted the model tiers and AI Builder’s owning division because these were not explicitly confirmed in the materials or transcript. I have also avoided describing SmartFIX as an electronic trading model, given the Council’s explicit clarification that it supports connectivity configuration rather than trade generation or execution.
+
+
+
+
+
+
+
+
+
 - Reviewed the proposed changes to the Firmwide Policy on Model Control and supporting standards with MRCC, including transitioning Policy approval from BRC to ERC and revisions to model risk tiering, annual review and revalidation requirements.
 * Reviewed with MRCC proposed changes to the Firmwide Policy on Model Control and supporting standards, including transitioning Policy approval from BRC to ERC and streamlining risk tiering, annual review and revalidation requirements.
 * Centrally calculated and provided model risk inherent risk ratings (IRRs) to divisions using a consistent methodology based on model inventory and risk tiering information.
