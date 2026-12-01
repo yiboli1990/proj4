@@ -1,3 +1,13 @@
+IRP Black Model Enhancement
+
+* MRM approved a significant enhancement to the IRP Black Submodel (GBM Public, Tier 1), used for pricing interest rate options and calibrating models for other interest rate products sensitive to volatility.
+* The enhancement marks the culmination of a three-year development effort, improving pricing accuracy, the consistency of volatility modeling and the stability of risk calculations.
+* MRM’s independent validation contributed to several improvements to the desk’s methodology. Two medium-severity findings raised during validation have been remediated, with one low-severity finding remaining outstanding.
+
+
+
+
+
 Approved a significant enhancement to the IRP Black model for USD interest rate options, marking the culmination of a three-year development effort, improving pricing accuracy and reducing model and risk instability
 
 
