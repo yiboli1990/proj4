@@ -1,3 +1,47 @@
+Correct. Based on the email thread, Claude Cowork received offline AIRCC sign-off for production functional testing only, not approval for business use. I would therefore position it as a separate bullet before the “AIRCC approved” section.
+
+AI Risk and Controls Council (AIRCC)
+
+- Claude Cowork, which is being positioned as a replacement for GitHub Copilot (GHCP), received offline AIRCC sign-off for production functional testing by 30 Engineering users. A pilot with approximately 200 business users is expected to come to AIRCC for formal approval in December.
+
+AIRCC approved:
+
+* TEBS AI …
+* AI Builder …
+* SmartFIX …
+
+The expected AIRCC review date for business use remains to be confirmed.
+
+
+
+AI Risk and Controls Council (AIRCC)
+
+* AIRCC approved:
+    * Claude Cowork, which is being positioned as a replacement for GitHub Copilot (GHCP), for production functional testing by 30 Engineering users starting November 24, with a formal AIRCC review for a pilot of approximately 200 business users expected in [December].
+    * TEBS AI (GBM Private, Tier 2), used by Capital Solution Group (CSG) to extract encumbrance inputs and trading terms from approximately 5,000 existing corporate loan credit agreements for a one-time backfill to address an FR 2052a liquidity reporting data defect and an Internal Audit action plan. The model will go live under a model waiver.
+    * AI Builder (Engineering, Tier 2), an agentic AI model that enables knowledge workers to build repeatable AI solutions, initially limited to approximately 300 users across OneGS, GBM Change and Engineering transformation teams for the “Program Reporting” work pattern.
+    * SmartFIX (GBM Public, Tier 3), an agentic AI model used by Engineering, Sales and Coverage teams to streamline electronic trading connectivity for clients across equities, equity options and futures businesses.
+    * Initial rollout of Synapse (Platform Solutions, Tier 4), an agentic AI model used to assist with operational support tasks and reporting across various GS platforms, to 50 users across EP and Cloud Engineering.
+    * Model validation is in progress for TEBS AI, AI Builder and SmartFIX.
+
+Model Validation Activities
+
+* MRM approved:
+    * Vulcan-MNPI (The Core Eng, Tier 2), used to identify potential inappropriate sharing of material non-public information (MNPI) in e-communications.
+        * The model replaces the previous rule-based surveillance, improving detection capabilities and reducing false-positive alerts.
+        * Medium-severity findings remaining outstanding relate to model robustness, enhancements to model testing and ongoing monitoring, and refinement of AI prompts.
+    * Agentic Bar Raising (The Core Eng, Tier 2), used to assess agentic AI code against the firm’s existing Bar Raising standards, identify potential risks and recommend improvements.
+        * The model will initially be applied across The Core Eng’s agentic AI use cases, with potential broader adoption given interest from GBM and Engineering.
+        * MRM’s independent analysis demonstrated that 96.7% of the model’s assessed outputs were supported by evidence from the code, exceeding the 90% target.
+        * Three medium-severity findings remain outstanding relating to prompt consistency and specification, defect-detection evaluation and performance thresholds, and model code change controls.
+
+Two items to confirm before circulation:
+
+* Claude Cowork: The email thread confirms offline approval for functional testing by 30 engineers and a subsequent formal AIRCC review for approximately 200 business users, but does not specify the expected review date. I have left December as a placeholder.
+* SmartFIX: I simplified the description based on the presentation and transcript, explicitly identifying the businesses supported. The description avoids implying that the model executes trades or performs client onboarding beyond technical connectivity. Validator confirmation remains pending.	
+
+
+
 IRP Black Model Enhancement
 
 * MRM approved a significant enhancement to the IRP Black Submodel (GBM Public, Tier 1), used for pricing interest rate options and calibrating models for other interest rate products sensitive to volatility.
