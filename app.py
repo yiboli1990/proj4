@@ -1,3 +1,7 @@
+Approved a significant enhancement to the IRP Black model for USD interest rate options, marking the culmination of a three-year development effort, improving pricing accuracy and reducing model and risk instability
+
+
+
 I’ve revisited our established AIRCC minutes approach, including Caroline’s feedback on the previous meeting minutes. For the December 1 meeting, I have focused on:
 
 * Preserving the chronological order of questions and responses.
