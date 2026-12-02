@@ -1,3 +1,144 @@
+I would retain the same structure across both versions so Bill can easily reference the supporting details during his discussion with Alex. For Alex, I have kept the updates high-level and outcome-focused. For Bill, I have retained the relevant context, validation milestones and remaining deliverables.
+
+1. Summary for Alex
+
+[A] AI
+
+* Implementation of AI Policy enhancements:
+    * Rolled out the AirHub registration workflow for User Developed AI Solutions (UDAI), with ~850 submissions to date.
+    * Completed preliminary review of exceptions to the “qualified engineer” criteria for access to agentic AI coding tools with AIRCC co-chairs.
+* Assessing alignment with the FSB’s report on Sound Practices for Responsible Adoption of AI and the OCC’s Supervisory Framework on Bank Use of Super Intelligence.
+* AIRCC as capstone: [TBU]
+
+[B] Changes to the Model Control Policy
+
+* MRCC approved the proposed changes to the model control framework in response to revised MRM guidance (SR 26-2), with ERC approval targeted for December 18.
+* Proposed changes were also socialized with the FRB.
+
+[C] Waiver Approvers
+
+* [TBU]
+
+[D] Key Validation Updates
+
+* [Complete] FRTB: Completed validation of UK FRTB Standardized Approach models for both CVA and Market Risk.
+* [Complete] Commod GnF: Approved the first significant enhancement in seven years to address limitations of the existing framework that led to divergent modeling approaches across regions.
+* [Complete] IRP: Approved enhancements to the IRP Black Submodel, marking the culmination of a three-year development effort and improving pricing accuracy and consistency between pricing and risk calculations.
+* [Complete] ICR Phase II Uplift: Approved the REITs ICR model, with validation of the Broker Dealer ICR model planned for completion by year-end.
+* [In progress] CCR: Validation is in progress for enhancements to relative value, concentration and sector shocks for the Prime Brokerage margin shortfall models.
+* [In progress] LMP: Approved the Collateral Allocator model, completing validation of three of the four models/QAs planned for LMP migration this year.
+* [In progress] Mortgage Agency Pricing Model Uplift: Phase II enhancements remain pending developer submission.
+
+[E] Industry Update
+
+* Attended the PwC Model Risk Management Roundtable, which focused primarily on revised MRM guidance (SR 26-2) and AI.
+
+2. Supporting details for Bill
+
+[A] AI
+
+Implementation of AI Policy enhancements
+
+* A new AirHub registration workflow for User Developed AI Solutions (UDAI), developed in less than one week by MRM Technology in The Core Engineering, went live in conjunction with publication of the updated AI Policy and Standard and firmwide communication.
+    * Approximately 850 UDAI registrations have been submitted in AirHub to date, with another 95 in draft status.
+* Access to agentic AI coding tools:
+    * Completed preliminary review of exceptions to the “qualified engineer” criteria with AIRCC co-chairs.
+    * Preliminary review with the CIO and CRO is targeted for this week. [TBU]
+    * Engineering and Tech Risk are working to make additional agentic AI coding tools, such as Claude Code, available to non-Engineers in an isolated environment.
+
+Regulatory Update
+
+* The Financial Stability Board (FSB) published its final report on Sound Practices for Responsible Adoption of AI, outlining 12 sound practices covering Board and senior management oversight, AI governance and accountability, risk assessment, model performance evaluation, human oversight, and third-party AI risk management.
+* The OCC released its Supervisory Framework on Bank Use of Super Intelligence for bank examiners.
+* Risk is assessing the alignment of the firm’s practices with these recent publications.
+
+AIRCC as Capstone
+
+* [TBU]
+
+Metrics (as of December 1)
+
+* There are 421 AI models and platforms in use, representing approximately 13% of the total model inventory.
+* There are 270 GenAI models and platforms in use, of which 5 (~2%) are Tier 1 and 198 (~73%) are Tier 4 or AI Platforms that do not require model validation.
+* AIRCC approved 26 new use cases over the past month, of which 15 (58%) were approved through the streamlined process, and 213 new use cases YTD, of which 166 (78%) were streamlined.
+
+GenAI / Agentic AI in Production (Quarterly Trend)
+
+[Insert chart]
+
+[B] Changes to the Model Control Policy
+
+* MRCC approved proposed revisions to the Firmwide Policy on Model Control (the “Policy”) and supporting standards following a review against the Federal Reserve’s revised guidance on model risk management (SR 26-2).
+* Under the revised governance framework, the Policy will be subject to approval by the Enterprise Risk Committee (ERC) instead of the Board Risk Committee (BRC).
+* Other key changes relate to model risk tiering, further tailoring of annual review and lower-tier model requirements, and alignment of revalidation requirements for Comprehensive Capital Analysis and Review (CCAR) models with those of other Tier 1 models.
+* The proposed changes were socialized with the FRB, with ERC approval targeted for December 18.
+
+[C] Waiver Approvers
+
+* [TBU]
+
+[D] Key Validation Updates
+
+[Complete] FRTB: MRM approved:
+
+* Seven SA-CVA capital models (The Core Eng, Tier 1), completing FRTB CVA validation work ahead of the PRA application for approval.
+* Nine FRTB-SA capital models (The Core Eng, Tier 1), completing FRTB Market Risk validation work ahead of the PRA and ECB go-live in January 2027.
+* Validation efforts are now shifting towards the FRB scope and FRTB Internal Models Approach (IMA).
+
+[Complete] Commod GnF:
+
+* MRM approved the first significant enhancement in seven years to the Commod GnF model (GBM Public, Tier 1), used to model forward commodity prices, to address limitations of the existing framework, which predates the growth of daily options and led to divergent modeling approaches across regions.
+* The enhancement better captures daily price movements in Power and Gas markets and establishes a consistent modeling framework across the U.S. and European businesses.
+
+[Complete] IRP Black Submodel Enhancements:
+
+* MRM approved enhancements to the IRP Black Submodel (GBM Public, Tier 1), used for pricing interest rate options and calibrating models for other interest rate products sensitive to volatility.
+* The enhancement marks the culmination of a three-year development effort, improving pricing accuracy and consistency between pricing and risk calculations.
+
+[Complete] ICR Phase II Uplift:
+
+* MRM approved the REITs ICR model (The Core Eng, Tier 1), developed as part of the Phase II ICR uplift to assign internal credit ratings to Real Estate Investment Trusts (REITs) and Real Estate Operating Companies (REOCs).
+* The model replaces the prior machine learning-based methodology with a regression-based approach that combines financial metrics and qualitative assessments to replicate ratings assigned by Credit Risk, improving accuracy and transparency.
+* Remaining validation planned for 2026: Broker Dealer ICR model.
+
+[In progress] CCR:
+
+* Validation is in progress for enhancements to relative value (RV), concentration and sector shocks for the Prime Brokerage (PB) margin shortfall models.
+
+[In progress] LMP:
+
+* MRM approved the Collateral Allocator model, completing validation of three of the four models/QAs planned for LMP migration this year.
+* Four high-severity findings relating to inconsistencies in model logic between Slang- and Python-based implementations were remediated through model enhancements prior to approval.
+* Remaining validation planned for 2026: DESCIFR LMP.
+
+[In progress] Mortgage Agency Pricing Model Uplift:
+
+* Phase II enhancements remain pending developer submission.
+
+[E] Industry Update
+
+Attended the PwC Model Risk Management Roundtable, which focused primarily on revised MRM guidance (SR 26-2) and AI. Discussions were largely consistent with previous industry engagements, with a few notable observations:
+
+* Peers are retaining Board approval of model risk policies, despite the revised guidance no longer explicitly prescribing Board involvement.
+* Some peers have more stringent waiver processes than the firm. Peers also face similar challenges with first-line adherence to model control requirements, including overdue findings.
+* One peer restricts the use of M365 Copilot to personal productivity and does not permit its use for business use cases.
+
+Items to confirm before finalizing
+
+* ICR Phase II Uplift: I retained the “Complete” status as drafted, although the Broker Dealer ICR model remains outstanding. It may be more appropriate to use “In progress” for the overall program.
+* IRP Black: Retained the agreed wording on pricing accuracy and consistency between pricing and risk calculations.
+* Model Control Policy: Used forward-looking language regarding ERC approval, given that formal approval is still pending.
+* AI Policy implementation: Replaced “went live last week” with non-time-specific wording, given that the materials are for next week’s meeting.
+* TBU items: Retained the placeholders for AIRCC as capstone, waiver approvers and the CIO/CRO review.
+
+
+
+
+
+
+
+
+
 SmartFIX (GBM Public, Tier 3), an agentic AI model used by the Equities and Futures FIX Connectivity team to streamline the setup and maintenance of clients' electronic trading connections, with read-only access for Sales and Coverage teams
 
 
