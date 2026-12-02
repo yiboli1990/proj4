@@ -1,3 +1,11 @@
+- Agentic Bar Raising (The Core Eng, Tier 2), used to assess agentic AI code against the firm’s existing Bar Raising standards, identify potential risks and recommend improvements.
+
+* The model will initially be applied across The Core Eng’s agentic AI use cases, with potential broader adoption given interest from GBM, AWM and Engineering. GBM is also developing a rule-based evaluation framework intended to complement Agentic Bar Raising.
+* MRM’s independent analysis demonstrated that 96.7% of the model’s assessed outputs were supported by evidence from the code, exceeding the 90% target.
+* Three medium-severity findings remain outstanding relating to prompt consistency and specification, defect-detection evaluation and performance thresholds, and model code change controls.
+
+
+
 Correct. Based on the email thread, Claude Cowork received offline AIRCC sign-off for production functional testing only, not approval for business use. I would therefore position it as a separate bullet before the “AIRCC approved” section.
 
 AI Risk and Controls Council (AIRCC)
