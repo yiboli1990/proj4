@@ -1,3 +1,9 @@
+SmartFIX (GBM Public, Tier 3), an agentic AI model used by the Equities and Futures FIX Connectivity team to streamline the setup and maintenance of clients' electronic trading connections, with read-only access for Sales and Coverage teams
+
+
+
+
+
 - Agentic Bar Raising (The Core Eng, Tier 2), used to assess agentic AI code against the firm’s existing Bar Raising standards, identify potential risks and recommend improvements.
 
 * The model will initially be applied across The Core Eng’s agentic AI use cases, with potential broader adoption given interest from GBM, AWM and Engineering. GBM is also developing a rule-based evaluation framework intended to complement Agentic Bar Raising.
