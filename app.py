@@ -1,3 +1,78 @@
+1. AI Validation Queue
+
+Discussion
+
+Caroline reviewed the AI validation queue statistics you gathered from Hui for Alex’s Monday meeting. The original table included both agentic AI and traditional ML models, covering Tier 1–3 models and Tier 4 platforms.
+
+Caroline raised the following concerns:
+
+* Scope: Tier 4 platforms should be excluded from the table, as their inclusion makes the validation queue confusing. She also questioned why 49 Tier 4 items remained unapproved and why approvals were not progressing more quickly.
+* Traditional ML models: Caroline indicated that traditional ML models were not particularly important for this update and could be removed.
+* Definition of validation queue: Caroline’s primary concern was that the numbers did not clearly distinguish between models awaiting MRM validation and models still under development. Models still under development should not be considered part of MRM’s validation queue.
+* Validation status: Caroline would ideally like to distinguish models operating under waivers, models undergoing validation, and models awaiting validation.
+
+Conclusion and agreed actions
+
+Revise the AI validation queue table to:
+
+* Include only Tier 1, Tier 2 and Tier 3 models.
+* Exclude Tier 4 platforms.
+* Focus on agentic AI models, with traditional ML models optional.
+* Clearly distinguish the following three statuses:
+
+Status	Definition
+Under Waiver	Models operating under a waiver
+Validation in Progress	Models currently undergoing MRM validation
+In Queue	Models for which development is complete and which are awaiting MRM validation
+
+You should reconnect with Hui to verify the underlying numbers and ensure the definitions are consistently applied.
+
+The revised materials should be reviewed by Caroline before being circulated for Monday’s meeting.
+
+The key takeaway: Caroline wants to understand the actual workload sitting with MRM, rather than the broader AI development pipeline. The table should clearly distinguish items awaiting MRM action from those still being developed.
+
+2. BRC Supplemental Information
+
+Discussion
+
+Caroline agreed that the supplemental information for the upcoming BRC deck could leverage the Summary of Proposals from the MRCC materials as its foundation.
+
+However, she wanted to supplement the existing material with additional regulatory and industry context that would help Alex respond to potential questions from the Board.
+
+Specifically, Caroline requested that the supplemental information cover:
+
+* Summary of proposed changes: Leverage the existing MRCC materials rather than recreating the summary.
+* Regulatory engagement: Highlight that the proposed changes have been socialized with the Federal Reserve.
+* Industry engagement: Highlight MRM’s participation in multiple industry roundtables, including discussions with peers regarding their approaches to implementing the revised model risk management guidance.
+* Peer practices: Provide relevant context on how peer institutions are approaching the revised guidance.
+* Other regulatory constraints: Explain that the Firm’s approach continues to be constrained by other applicable regulatory requirements, particularly PRA SS1/23.
+
+Caroline specifically framed the exercise as:
+
+Just think about if Alex were getting a question, like, what might be helpful for him to know?
+
+Conclusion and agreed actions
+
+Prepare the supplemental information using the MRCC Summary of Proposals, supplemented by regulatory engagement, industry benchmarking and other applicable regulatory requirements.
+
+The draft should be prepared today and sent to Caroline for review, as the submission is due tomorrow, December 4.
+
+Suggested wording for the additional BRC supplemental information
+
+I would retain the existing MRCC Summary of Proposals and add a short section along the following lines:
+
+Additional Regulatory and Industry Context
+
+* The proposed changes have been socialized with the Federal Reserve.
+* MRM has participated in multiple industry roundtables and engaged with peer institutions to understand industry practices and approaches to implementing the revised U.S. model risk management guidance.
+* In developing the proposed changes, MRM continues to consider other applicable regulatory requirements, including the PRA’s Supervisory Statement SS1/23, which constrain the extent to which certain model risk management requirements can be streamlined.
+
+I would avoid stating that the Federal Reserve endorsed the changes or that the proposed approach is aligned with peer practices unless we have explicit evidence supporting those statements. Caroline only confirmed regulatory socialization and industry engagement, not endorsement or industry consensus.
+
+
+
+
+
 I reviewed our previous discussions, but I couldn’t locate the specific meeting transcript covering both the AI validation queue and BRC supplemental information.
 
 Based on the earlier discussions, I can confirm the following:
