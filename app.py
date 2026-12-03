@@ -1,3 +1,32 @@
+Summary for Alex
+
+Regulatory Updates
+
+* ECB IMM Exam: ECB issued its final decision letter with 18 findings, including a requirement for GSBE-specific approval of MRM validation reports for IMM models, with a broader recommendation covering all models used by GSBE.
+* ECB ICAAP Exam: Exit meeting held on November 25. Feedback was submitted to the ECB on 11 draft findings, with the final report expected by year-end.
+
+Supporting details for Bill
+
+Regulatory Updates
+
+ECB Internal Models Method (IMM) Exam
+
+* ECB issued its final decision letter with 18 findings, including a requirement for GSBE-specific approval of MRM validation reports.
+* While the requirement is specific to IMM models, the associated ECB recommendation extends the scope to all models used by GSBE.
+
+ECB Internal Capital Adequacy Assessment Process (ICAAP) Exam
+
+* The exit meeting was held on November 25. Feedback was submitted to the ECB on the draft assessment report and 11 findings, which will inform the final report expected by year-end.
+* Key areas relevant to MRM include:
+    * Weaknesses in operational risk capital modeling and internal validation, including model testing and ongoing monitoring.
+    * Weaknesses in independent data quality checks.
+    * Absence of requirements for independent review and approval of changes to lower-tier qualitative approaches prior to go-live.
+
+I have retained the distinction between the IMM-specific requirement and the broader ECB recommendation, as well as the final status of the IMM findings versus the draft status of the ICAAP findings.
+
+
+
+
 I would include this as a separate item under D Key Validation Updates, highlighting the model issue, its risk impact and the follow-up action.
 
 Summary for Alex
