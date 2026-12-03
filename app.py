@@ -1,3 +1,19 @@
+Dear Visa Support Team,
+
+I am writing to follow up on my emergency H-1B visa appointment request submitted on November 30, 2026 (China Standard Time), which remains under review.
+
+Emergency Request ID: 9ed5876f-5fec-f111-bda1-001dd8112093
+
+My scheduled departure from the United States is December 10, 2026, and my return flight is December 31, 2026. My timely return is critical to fulfilling time-sensitive regulatory and business obligations at Goldman Sachs, as detailed in my emergency request.
+
+Given that my planned departure is only one week away, I would greatly appreciate it if you could kindly escalate my inquiry to the relevant consular team for prompt consideration.
+
+Additionally, due to the technical error encountered during my original submission, I would appreciate confirmation that my supporting documents, particularly my employer support letter, are available to the reviewing consular officer.
+
+Thank you very much for your time and assistance.
+
+
+
 I would retain the same structure across both versions so Bill can easily reference the supporting details during his discussion with Alex. For Alex, I have kept the updates high-level and outcome-focused. For Bill, I have retained the relevant context, validation milestones and remaining deliverables.
 
 1. Summary for Alex
