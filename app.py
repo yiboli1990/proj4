@@ -1,3 +1,21 @@
+I would fill in the Feedback/Request form as follows:
+
+Title
+
+Urgent Follow-Up on Pending Emergency H-1B Visa Appointment Request
+
+Case Type
+
+Request
+
+Subject
+
+Emergency Appointment Request – Status Inquiry and Escalation
+
+I would select Request rather than Complaint or Technical Issue, if available. Our primary objective this time is to request an expedited review of your pending application and have the inquiry escalated to the consular team, rather than resolve the previous attachment upload issue.
+
+
+
 Dear Visa Support Team,
 
 I am writing to follow up on my emergency H-1B visa appointment request submitted on November 30, 2026 (China Standard Time), which remains under review.
