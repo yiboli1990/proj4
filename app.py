@@ -1,3 +1,23 @@
+I would include this as a separate item under D Key Validation Updates, highlighting the model issue, its risk impact and the follow-up action.
+
+Summary for Alex
+
+* Agency Mortgage Risk: Investigation following recent interest rate risk limit breaches identified a product setup issue in the Agency CMBS portfolio. The correction reduced interest rate risk by ~$250k/bp but resulted in an unexpected CSW limit breach. Enhanced monitoring is being implemented to identify positions with negative option-adjusted spreads (OAS).
+
+Supporting details for Bill
+
+Agency Mortgage Risk – Model Issue and CSW Limit Breach
+
+* Following the IR +50bps limit breaches for the Agency Mortgage desk, GBM leadership has focused on ensuring the accuracy of model DV01, with Strats tasked with investigating and reducing material discrepancies between model and trader DV01s.
+* Investigation of the Agency CMBS portfolio identified a product setup issue whereby missing or zero cap inputs caused certain positions to behave like zero-coupon bonds, overstating interest rate risk. The correction reduced interest rate risk by ~$250k/bp.
+* The CSW impact of the correction was not identified in advance, with CSW moving from approximately +$140mm to -$40mm, resulting in a limit breach.
+* The issue also highlights a limitation of the CSW methodology, which applies relative shocks to OAS regardless of whether spreads are positive or negative. This can result in cash positions showing gains under stress when OAS is negative. Under an additive shock methodology, the desk would have breached the limit earlier.
+* As a follow-up, an OAS monitoring report is being developed to flag material positions with negative OAS.
+
+I would avoid assigning a Complete status to this item, as the product setup issue has been corrected but the monitoring enhancement remains in progress.
+
+
+
 I would fill in the Feedback/Request form as follows:
 
 Title
