@@ -1,3 +1,34 @@
+I reviewed our previous discussions, but I couldn’t locate the specific meeting transcript covering both the AI validation queue and BRC supplemental information.
+
+Based on the earlier discussions, I can confirm the following:
+
+1. AI validation queue
+
+The broader discussion on AI validation and reporting focused on:
+
+* Increasing AI model inventory and validation activity, including growing Tier 2 and Tier 3 activity.
+* Presenting AI validation activity thematically rather than listing individual model approvals.
+* Working with Bo to identify material AI developments and their model risk implications.
+
+However, I couldn’t verify the specific discussion or conclusion regarding the validation queue, including prioritization, capacity, backlog or reporting requirements.
+
+2. BRC supplemental information
+
+The previously agreed direction for streamlining BRC reporting was to:
+
+* Retain the Executive Summary and Risk Appetite Statement metrics.
+* Focus on aggregate model risk, material developments, emerging risks and significant trends.
+* Streamline detailed model inventory, validation activity and findings reporting.
+* Retain more granular operational reporting at FRAC and MRCC.
+* Focus AI reporting on material developments and risk implications rather than individual approvals.
+
+However, I couldn’t confirm whether the latest discussion concluded that the detailed information should be removed entirely, retained as supplemental information, or provided separately upon request.
+
+Could you paste the latest meeting transcript? I can then extract the discussion, Caroline’s conclusions, agreed actions and any outstanding follow-ups for both topics, distinguishing confirmed decisions from suggestions raised during the meeting.
+
+
+
+
 Summary for Alex
 
 Regulatory Updates
