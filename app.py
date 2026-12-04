@@ -1,3 +1,36 @@
+1. Summary for Alex
+
+* RBI Model Risk Guidance: RBI issued its final model risk management guidance, incorporating feedback from the firm’s advocacy on the model definition. MRM is assessing the requirements and planning next steps for implementation ahead of upcoming RBI inspections of the India entities.
+
+2. Supporting details for Bill
+
+RBI Model Risk Guidance
+
+* RBI issued its final model risk management guidance, incorporating feedback from the firm’s advocacy on the model definition. Key provisions include:
+    * Model Definition: Additional illustrations clarify that tools applying fixed logic without inference need not be classified as models.
+    * Model Approvals: A management committee is required to oversee implementation of the MRM Policy, including approval of high-risk models.
+    * Third-Party Models: MRM Policy requirements remain applicable to third-party models, with independent validation and ongoing testing commensurate with model risk tiering.
+* MRM is reviewing the final guidance and planning next steps for implementation, taking into consideration upcoming RBI inspection activities:
+    * GICL: Inspection tentatively scheduled for the first week of January 2027.
+    * GIFL: Preliminary data request received, with no onsite inspection confirmed to date.
+
+3. Weekly CRO Update
+
+RBI Model Risk Management Guidance
+
+* RBI issued its final model risk management guidance, incorporating feedback from the firm’s advocacy on the model definition, clarifying that tools applying fixed logic without inference need not be classified as models.
+* Other key provisions relate to management committee oversight and approval of high-risk models, and risk-based validation and ongoing testing requirements for third-party models.
+* MRM is assessing the final requirements and planning next steps for implementation ahead of anticipated RBI inspection activities for the India entities.
+
+I have kept the inspection dates tentative and avoided implying that an implementation action plan has already been finalized.
+
+
+
+
+
+
+
+
 Trade: Soft-Cap ASR with Greenshoe Upsize
 
 Counterparty: Not provided
