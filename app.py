@@ -1,3 +1,22 @@
+Trade: Soft-Cap ASR with Greenshoe Upsize
+
+Counterparty: Not provided
+
+Notional: USD 200 million
+
+Terms: Three-month soft-cap accelerated share repurchase on a large-cap communication services stock, with a soft cap set at approximately 125% of spot. The minimum notional is determined based on the proportion of calculation days where VWAP is at or below the soft cap, with GS retaining discretion to set the final notional between the calculated minimum and USD 200 million; any unused notional is returned to the client. The trade also includes a fixed USD 4 million cash payment upon ASR termination.
+
+Economics: Expected P&L of approximately USD 4 million, subject to market conditions on the trade date.
+
+Reason for Waiver: The waiver is required for three features: (i) the greenshoe upsize option, (ii) migration of the pricing methodology from HMC to AMC to better capture the optimal early exercise strategy given the dependence on both Spot vs. Average and the number of days VWAP remains below the soft cap, and (iii) the delayed USD 4 million cash payment upon ASR termination. Features (i) and (ii) have been implemented but remain under MRM review.
+
+Booking During Waiver Period: Following the code change under waiver, the greenshoe upsize feature and AMC pricing methodology will be booked in the intended setup. The USD 4 million cash payment will be booked with settlement at expiry.
+
+Limitations and Compensating Controls: The primary remaining limitation is that the delayed cash payment is not explicitly modeled. The resulting carry impact is estimated at no more than approximately USD 42k, or 2 bps, which is materially below typical Monte Carlo noise of approximately 10 bps. Trading and IBD will monitor the ASR daily to ensure the cash settlement date is accurately maintained and reflected in client communications. Features (i) and (ii) are expected to be fully resolved upon completion of MRM review, anticipated within approximately two weeks.
+
+
+
+
 1. AI Validation Queue
 
 Discussion
