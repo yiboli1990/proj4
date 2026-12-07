@@ -1,3 +1,276 @@
+I reviewed the discussion against both the CRO and Strats drafts. Bill’s comments primarily focused on understanding the root cause and history of the Agency Mortgage issue, the overdue thematic finding, the interpretation of RCSA ratings, and the broader application of Agentic Bar Raising to improve the efficiency of AIRCC reviews and MRM validation.
+
+The CRO update should remain focused on material risks, management actions and program developments, while the Strats update should provide more technical context, developer responsibilities and implications for model development and governance.
+
+1. Changes required based on today’s discussion
+
+CRO update
+
+Topic	Required additions or changes
+FRTB	No substantive changes requested. Retain the completion of EMEA SA validation and the shift in focus towards FRB scope and IMA.
+Agency Mortgage / CSW	Expand the explanation of the underlying data or product setup issue, why it was identified now, how long it has existed, and whether other positions are affected. Highlight that the issue was identified through the ongoing remediation efforts driven by Market Risk and MRM.
+LMP / DESCIFR	Refresh the validation status before distribution. No substantive change to the Collateral Allocator update.
+AI model utilization	Bill requested an analysis of models that underwent validation but subsequently experienced limited or no usage. This is a new follow-up, potentially for a future CRO update.
+Thematic Finding	Explicitly highlight that the finding is overdue. Obtain the latest remediation status, remaining inventory gaps, reasons for delay, revised completion timeline and escalation status.
+ERMF / RCSA	Reflect that further review and calibration of the indicative control and residual risk ratings are in progress to ensure consistency with MRM’s assessment of model risk under the Model Control Program.
+Regulatory Updates	No substantive changes requested.
+
+Agency Mortgage – specific questions raised by Bill
+
+This was the most extensively discussed item. We need to obtain the following information from Shipra and the relevant validation team:
+
+* Root cause: Whether the issue originated from vendor data, GS’s consumption of vendor data, or a broader implementation issue.
+* History: When the issue was introduced and how long the affected positions have been subject to incorrect risk calculations.
+* Discovery: Clarify the linkage to the earlier interest rate risk limit breaches, MRM findings and ongoing efforts to reconcile model and trader DV01s.
+* Scope and impact: Affected portfolios and legal entities, whether other positions have similar issues, and potential historical implications for CSW limit utilization.
+* Monitoring: Establish an MRM monitoring report to identify negative OAS positions, distinguish legitimate negative spreads from potential modeling or data issues, and raise findings where appropriate.
+* Related finding: Quantify the expected CSW impact of the outstanding inverse IO modeling finding, which is expected to have an impact in the opposite direction.
+
+Bill was particularly concerned about whether this was a recently introduced issue or a longstanding issue that had remained undetected.
+
+Strats update
+
+Topic	Required additions or changes
+Claude Cowork	Refresh the status following the upcoming AIRCC meeting, including the proposed rollout to approximately 200 business users.
+Agentic Bar Raising	Add the recent approval, approved scope, initial deployment and potential expansion to other divisions. Clarify how this complements GBM’s rule-based framework and Engineering’s planned integration.
+AIRCC Bar Raising	Add the ongoing development of an AIRCC-specific assessment tool, intended to identify common issues before AIRCC submission and improve the efficiency of AIRCC reviews and MRM validation.
+AI efficiency	Obtain estimates of the cost of running Agentic Bar Raising and potential time and cost savings associated with existing review processes, including preparation time.
+Agency Mortgage / CSW	Include the same root cause and remediation updates as the CRO, with more technical detail on cash flows, OAS calibration and CSW methodology.
+IRP Black	No substantive changes requested.
+Thematic Finding	Add the overdue status, remediation progress, remaining actions and expectations for Strats.
+CCAR 2027	Highlight that validation will be conducted under the revised CCAR revalidation framework this cycle, subject to confirmation of the implementation approach.
+
+One important distinction: the discussion on RCSA was an internal management challenge regarding the appropriateness of the indicative ratings. I would not reproduce that discussion directly in the CRO materials or imply that a revised methodology has already been agreed.
+
+2. Revised CRO draft
+
+I have retained the existing structure and used TBU – ... placeholders where further input is required from the relevant managers.
+
+Top of Mind
+
+FRTB: Completed validation of FRTB SA models for EMEA entities, including approvals of:
+
+* Seven SA-CVA capital models (The Core Eng, Tier 1) ahead of PRA go-live in January 2027.
+    * Outstanding medium-severity findings relate to incomplete risk-factor sensitivities, wrong-way risk and SIMM projection simplifications, ongoing monitoring, and calibration deficiencies.
+* Ten additional CVA tradables, completing the validation scope for the PRA application and enabling approximately $8bn of RWA savings versus BA-CVA.
+    * Twelve findings were raised across the tradables (1 Sev1, 9 Sev2, 2 Sev3), primarily covering implementation, risk-factor simulation/Gap Risk, exposure regression and modeling simplifications. The Sev1 finding relating to Index Options was remediated.
+* Nine FRTB-SA capital models (The Core Eng, Tier 1) and a qualitative approach (The Core Eng, Tier A), ahead of PRA and ECB go-live in 2027.
+    * One high-severity finding relating to documentation was remediated prior to approval.
+    * Outstanding medium-severity findings relate to methodology, assumptions, data completeness, ongoing monitoring and documentation.
+* Validation efforts are now shifting towards the FRB scope and FRTB Internal Models Approach (IMA).
+
+Validation Activities
+
+Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW limit breach following the correction of a product setup error in the Agency CMBS portfolio.
+
+* The issue was identified by Strats as part of ongoing remediation efforts driven by Market Risk and MRM following earlier interest rate risk limit breaches and discrepancies between model and trader DV01s.
+* The error resulted in incorrect cash flow projections and materially negative option-adjusted spreads (OAS). [TBU – root cause of the error, when it was introduced and the duration of the impact.]
+* The correction reduced interest rate risk by ~$250k/bp but resulted in a CSW limit breach, with CSW moving from approximately +$140mm to -$40mm on the impacted positions. The impact was exacerbated by the CSW methodology, which applies relative shocks to OAS regardless of whether spreads are positive or negative.
+* MRM is assessing whether similar issues exist across other mortgage positions and establishing an OAS monitoring report to identify and investigate material positions with negative OAS, with findings to be raised where appropriate.
+* Separately, remediation of an outstanding finding relating to the interest rate modeling of inverse IOs is expected to reduce CSW exposure. [TBU – estimated impact and remediation timeline.]
+
+IRP Black Submodel: MRM approved enhancements to the IRP Black Submodel (GBM Public, Tier 1), introducing new analytics for USD vanilla interest rate products and calibrated interest rate volatility payoffs.
+
+* The enhancement marks the culmination of a three-year development effort, improving pricing accuracy and consistency between pricing and risk calculations.
+
+Liquidity Metrics Platform (LMP): MRM approved the LMP Collateral Allocator model (The Core Eng, Tier 1), used to determine encumbrance tenors and net cash flows to feed regulatory reporting.
+
+* Four high-severity findings relating to inconsistent logic between Slang- and Python-based implementations were remediated prior to approval.
+* This approval marks the completion of three of the four models/QAs planned for the LMP migration this year, with validation of the DESCIFR model remaining in progress. [TBU – latest validation status and expected completion.]
+
+Program Update
+
+Model Control Framework Enhancements
+
+* MRCC approved the proposed changes to the model control framework in response to revised MRM guidance (SR 26-2), with the Policy subject to ERC approval this month.
+* Proposed changes were also socialized with the FRB. Changes to CCAR revalidation requirements will be implemented in the coming cycle, with other changes, including those relating to annual reviews, subject to PRA pre-notification.
+
+Thematic Finding – Prime Services Inventory Management
+
+* The medium-severity thematic finding (moderate EIR issue) relating to model inventory completeness within Prime Services Inventory Management is overdue as of [TBU – original due date].
+* The finding was raised following repeated instances of missed model inventory, with remediation requiring both the resolution of identified inventory gaps and enhancements to first-line controls around inventory completeness.
+* To date, Strats have declared seven new models, of which four are in use, with another six potential models under discussion. These primarily relate to Prime Services funding projections, cost attribution and regulatory reporting. [TBU – refresh inventory numbers and status.]
+* [TBU – outstanding remediation actions, reasons for delay, revised completion timeline and escalation to GBM leadership.]
+
+ERMF Integration
+
+* MRM centrally calculated and provided model risk RCSA inherent risk ratings (IRRs) to divisions using a consistent methodology leveraging model inventory and risk tiering information.
+* Updated model risk RCSA guidance has been reviewed with MRCC. Control rating is in progress, with further review of indicative control and residual risk ratings to ensure alignment with MRM’s assessment of model risk under the Model Control Program.
+
+Regulatory Update
+
+ECB Internal Models Method (IMM) Exam: ECB issued its final decision letter with 18 findings, including a requirement for GSBE-specific approval of MRM validation reports.
+
+* While the requirement is specific to IMM models, the associated ECB recommendation extends the scope to all models used by GSBE.
+
+Reserve Bank of India (RBI) Model Risk Guidance: RBI issued its final model risk management guidance, incorporating feedback from GS’s advocacy on the model definition.
+
+* MRM is assessing the requirements and planning next steps for implementation, taking into consideration upcoming RBI inspection activities for the India entities.
+
+Potential additional CRO item – AI model utilization
+
+Bill specifically mentioned that Alex should receive an analysis of the validation effort spent on models that subsequently see little or no usage. However, the discussion did not establish that this analysis has started.
+
+I would keep the following as a potential addition, pending confirmation and supporting data.
+
+AI Model Utilization
+
+* [TBU – MRM analysis of AI models that have undergone validation but subsequently experienced limited or no usage, including the associated validation effort and opportunities to improve prioritization of validation resources.]
+
+This could become a useful strategic discussion on the allocation of MRM resources, rather than simply another inventory metric.
+
+3. Revised Strats draft
+
+For the Strats update, I have expanded the AI section to capture the discussion on Agentic Bar Raising, its broader application across divisions and the planned enhancements to the AIRCC submission process.
+
+[D] Artificial Intelligence (AI)
+
+Program Updates
+
+* Implementation of the AI Policy enhancements is in progress.
+* Development of an AIRCC-specific Agentic Bar Raising tool is in progress to identify potential issues prior to AIRCC submission, facilitate preparation of supporting documentation and improve the efficiency of AIRCC reviews and MRM validation.
+    * The tool will incorporate additional considerations relating to Legal, Compliance, Privacy and Data, and is being designed to adapt to evolving policy requirements and feedback from AIRCC reviews.
+    * The intended process is for developers to run the tool and address identified issues against established thresholds prior to AIRCC submission. [TBU – implementation timeline and proposed submission requirements.]
+    * [TBU – estimated cost of running Agentic Bar Raising and potential efficiency gains relative to existing Bar Raising and AIRCC review processes.]
+
+AI Risk and Controls Council (AIRCC)
+
+* Claude Cowork (Engineering, AI Platform) received offline AIRCC sign-off for functional testing by 30 Engineers.
+    * Claude Cowork is intended to be a more suitable alternative to GitHub Copilot for non-developers.
+    * Engineering is targeting AIRCC approval for an initial rollout to approximately 200 business users this month. [TBU – outcome of upcoming AIRCC review.]
+* AIRCC approved:
+    * AI Builder (Engineering, Tier 2), an agentic AI model that enables knowledge workers to build repeatable AI solutions, initially limited to approximately 300 users across OneGS, GBM Change and Engineering transformation teams for the “Program Reporting” work pattern.
+    * SmartFIX (GBM Public, Tier 3), an agentic AI model used by the Equities and Futures FIX Connectivity team to streamline the setup and maintenance of clients’ electronic trading connections.
+* Model validation is in progress for AI Builder and SmartFIX.
+
+Validation Activities
+
+* MRM approved Agentic Bar Raising (The Core Eng, Tier 2), used to assess agentic AI code against the firm’s existing Bar Raising standards, identify potential risks and recommend improvements.
+    * MRM’s independent analysis demonstrated that 96.7% of the model’s assessed outputs were supported by evidence from the code, exceeding the 90% target.
+    * The model will initially be applied across The Core Eng’s agentic AI use cases, with potential expansion to other divisions, including GBM, AWM and Engineering. [TBU – confirm approved scope and governance requirements for expansion.]
+    * GBM is developing a rule-based evaluation framework to complement Agentic Bar Raising, and Engineering is planning to integrate Agentic Bar Raising into its existing review process. [TBU – confirm integration plans and timeline.]
+    * Three medium-severity findings remain outstanding relating to prompt consistency and specification, defect-detection evaluation and performance thresholds, and model code change controls.
+* MRM approved three new features (Composer, Workspace and Proactive) for Prism (GBM Public, Tier 2), an agentic AI model that produces intraday market research and responds to Sales and Trading queries.
+    * Composer provides a web-based interface to interact with Prism; Workspace enables users to schedule tasks and share prompts; and Proactive delivers scheduled emails covering usage statistics and recommendations.
+    * During validation, MRM identified a bug that caused Prism to omit special characters, including minus signs, making positive and negative returns indistinguishable. The bug was fixed prior to approval.
+
+Regulatory Updates
+
+* There continues to be a high volume of regulatory inquiries on AI, including questions from SEC/FINRA on the use of AI in model development and validation, an AI inventory request from the FRB, and a questionnaire from the Bank of Italy.
+
+[E] Mortgage Agency Market Risk Limit Breach (CSW)
+
+* As part of ongoing remediation efforts following earlier interest rate risk limit breaches and discrepancies between model and trader DV01s, Strats identified a product setup error in the Agency CMBS portfolio.
+* Zero or null cap inputs resulted in incorrect cash flow projections, understating projected interest payments and requiring materially negative OAS to calibrate to market prices. [TBU – confirm root cause, including whether the issue relates to vendor data or GS’s consumption of the data, and when the issue was introduced.]
+* The correction reduced interest rate risk by ~$250k/bp but resulted in a CSW limit breach, with CSW moving from approximately +$140mm to -$40mm on the impacted positions.
+    * The impact was exacerbated by the CSW methodology, which applies relative shocks to OAS regardless of whether spreads are positive or negative, resulting in spread tightening rather than widening for positions with negative OAS.
+* MRM is establishing an OAS monitoring report to identify and investigate material positions with negative OAS, distinguish legitimate negative OAS from potential modeling or data issues, and raise findings where appropriate.
+    * [TBU – results of the broader review of mortgage positions and any additional issues identified.]
+* Separately, remediation of an outstanding finding relating to the interest rate modeling of inverse IOs is expected to reduce CSW exposure. [TBU – estimated CSW impact and remediation timeline.]
+
+[F] IRP Black Submodel Enhancements
+
+* MRM approved enhancements to the Tier 1 IRP Black Submodel, introducing new analytics for USD vanilla interest rate products and calibrated IR-volatility payoffs.
+* The enhancement marks the culmination of a three-year development effort and improves consistency between SVLV dynamics and implied-volatility smiles, particularly for backbone inference from market skews and extreme-strike CMS replication.
+* During validation, MRM conducted independent analyses including benchmark comparisons, backbone and skew stability assessments, CMS convexity-correction testing, and dollar-price and Delta impact assessments.
+
+[G] Thematic Finding – Prime Services Inventory Management
+
+* MRM raised a medium-severity thematic finding (moderate EIR issue) on model inventory completeness within Prime Services Inventory Management following repeated instances of missed model inventory. The finding is overdue as of [TBU – original due date].
+* Remediation requires Strats to address identified inventory gaps and strengthen first-line controls to ensure ongoing model inventory completeness.
+* To date, Prime Services Inventory Management Strats have declared seven new models, of which four are in use, with another six potential models under discussion. [TBU – refresh inventory numbers and status.]
+    * The models primarily relate to Prime Services funding projections, cost attribution and regulatory reporting.
+* [TBU – progress on enhancements to first-line inventory completeness controls, remaining remediation actions and reasons for delay.]
+* [TBU – revised remediation timeline and escalation status.]
+
+[H] CCAR 2027
+
+* MRM has kicked off the validation process for CCAR 2027 following the November 2 due date for new models and model changes.
+* The revised CCAR revalidation framework will be implemented this cycle, aligning revalidation requirements for CCAR models with those of other Tier 1 models. [TBU – confirm implementation approach and scope of validation activities for CCAR 2027.]
+* There are 13 open findings within GBM Public, including three overdue findings from CCAR 2026 and nine findings raised during the mid-cycle Trading NIM uplift due ahead of CCAR 2027 submission.
+* In addition to remediation of open findings, MRM is reviewing the controls around the CASTLE upload process that contributed to errors in the mid-cycle NIM reporting.
+
+4. Information to request from relevant managers
+
+To make the follow-up process easier, I would consolidate the outstanding questions into the following requests rather than circulate individual questions for each placeholder.
+
+Shipra / Mortgage Validation Team
+
+Agency Mortgage and CSW
+
+Could you please provide additional details on the root cause of the Agency CMBS issue (vendor data vs. GS data consumption/implementation), when the issue was introduced, affected portfolios/entities, and whether similar issues have been identified across other mortgage positions? Please also provide an update on the OAS monitoring report and the expected CSW impact and remediation timeline for the outstanding inverse IO finding.
+
+Copy
+
+Prime Services Validation Team
+
+Thematic finding
+
+Could you please provide the latest status of the overdue thematic finding on Prime Services Inventory Management, including the original due date, updated inventory numbers, progress on first-line control enhancements, remaining remediation actions, reasons for delay, revised completion timeline and whether the delay has been escalated to GBM leadership?
+
+Copy
+
+Bo / AI Validation Team
+
+Agentic Bar Raising
+
+Could you please confirm the approved scope of Agentic Bar Raising, any governance requirements prior to expansion beyond The Core Eng, and the planned integration with GBM’s rule-based evaluation framework and Engineering’s review process? Please also provide the latest status of the AIRCC-specific Bar Raising tool, including its additional capabilities, intended submission requirements and implementation timeline.
+
+Copy
+
+AI Program / AIRCC Team
+
+Efficiency and model utilization
+
+Following today’s discussion with Bill, could we estimate the cost of running Agentic Bar Raising relative to the existing Bar Raising and AIRCC review processes, including meeting attendance and preparation time? Separately, could we assess the population of AI models that have undergone validation but subsequently experienced limited or no usage, including the associated validation effort where available?
+
+Copy
+
+LMP Validation Team
+
+DESCIFR
+
+Could you please provide the latest validation status of the remaining DESCIFR deliverable for the LMP migration, including expected completion, any material outstanding issues and potential risks to the year-end timeline?
+
+Copy
+
+CCAR Validation Team
+
+Revised revalidation framework
+
+Could you please confirm the implementation approach for the revised CCAR revalidation requirements for the 2027 cycle, including how the scope of validation activities will differ from prior cycles and whether any implementation decisions remain outstanding?
+
+Copy
+
+5. Other management follow-ups to track
+
+There were several additional points raised by Bill that I would track separately rather than immediately include in the CRO or Strats updates.
+
+Follow-up	Management expectation
+RCSA rating calibration	Hold a separate discussion to review rating methodology, weighting of metrics, treatment of existing issues and alignment with Model Control Program reporting.
+AI model utilization	Assess validation effort spent on models with limited or no subsequent usage, with a view to presenting the analysis to Alex.
+AIRCC cost analysis	Estimate the annual cost of AIRCC reviews, including attendee compensation costs and pre-meeting preparation.
+Agentic Bar Raising cost-benefit	Compare the estimated $10–$30 per run, or approximately $50 for more complex applications, against potential savings in developer, reviewer and committee time.
+Thematic finding escalation	Confirm the appropriate GBM senior stakeholder for escalation and the status of communication regarding the overdue finding.
+Negative OAS monitoring	Establish ongoing MRM monitoring, rather than treating the Agency CMBS issue as an isolated remediation exercise.
+
+Points to verify before distribution
+
+* Agency Mortgage: The precise root cause and duration remain unconfirmed. Bill discussed several possible explanations, none of which should be presented as established facts.
+* Thematic finding: The seven declared models and six potential models are based on the information provided before the meeting and need to be refreshed.
+* Agentic Bar Raising: The initial deployment scope and formally approved scope may differ. Bill explicitly requested confirmation.
+* RCSA: No decision was made to change the rating methodology. The draft therefore reflects further review rather than an agreed methodology change.
+* DESCIFR AI: I have not included the internal discussion regarding limited functionality and anticipated low utilization in the CRO draft. No final validation outcome was established.
+* AIRCC efficiency: The proposed pre-submission assessment requirements and potential cost savings remain under development and should not be presented as implemented controls.
+
+Of all the updates, I would prioritize obtaining responses on the Agency Mortgage root cause, the overdue Prime Services thematic finding, and the approved scope of Agentic Bar Raising before sending the materials back to Bill and Caroline. These were the areas where Bill expressed the most substantive challenge or explicitly requested further clarification.
+
+
+
+
+
+
+
 1. Summary for Alex
 
 * RBI Model Risk Guidance: RBI issued its final model risk management guidance, incorporating feedback from the firm’s advocacy on the model definition. MRM is assessing the requirements and planning next steps for implementation ahead of upcoming RBI inspections of the India entities.
