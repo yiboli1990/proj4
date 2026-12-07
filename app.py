@@ -1,3 +1,11 @@
+Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW limit breach following the correction of a product setup error in the Agency CMBS portfolio.
+The error was identified as part of ongoing efforts driven by Market Risk and MRM to address discrepancies between model and trader DV01s. [TBU – root cause and how long the issue has existed.]
+The correction reduced interest rate risk by ~$250k/bp but resulted in a CSW limit breach, with the impact exacerbated by the CSW methodology's treatment of negative OAS.
+MRM is establishing an OAS monitoring report to identify and investigate similar issues across mortgage portfolios.
+
+
+
+
 I reviewed the discussion against both the CRO and Strats drafts. Bill’s comments primarily focused on understanding the root cause and history of the Agency Mortgage issue, the overdue thematic finding, the interpretation of RCSA ratings, and the broader application of Agentic Bar Raising to improve the efficiency of AIRCC reviews and MRM validation.
 
 The CRO update should remain focused on material risks, management actions and program developments, while the Strats update should provide more technical context, developer responsibilities and implications for model development and governance.
