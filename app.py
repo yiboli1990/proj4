@@ -1,3 +1,8 @@
+Hi Caroline, just a quick update. I’ve been trying to secure a visa interview for my trip to China but unfortunately haven’t been able to get an appointment due to limited capacity. I’ve decided to cancel my trip and will be in the office through next Thursday. I’ll also remain reachable throughout the holiday season.
+
+
+
+
 CRO Update
 
 Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW limit breach following the correction of a product setup error in the Agency CMBS portfolio.
