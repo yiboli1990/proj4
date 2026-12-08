@@ -1,3 +1,12 @@
+Thematic Finding: The medium-severity thematic finding (moderate EIR issue) relating to model inventory completeness within Prime Services Inventory Management is overdue as of November 30.
+
+* To date, Strats have declared seven new models, with another six potential models under discussion. These primarily relate to Prime Services funding projections, cost attribution and regulatory reporting.
+* Outstanding remediation actions include root cause analysis, establishment of sustainable first-line controls and team training. MRM is working with Strats to establish a revised remediation timeline.
+
+
+
+
+
 AIRCC conditionally approved
 
 * Claude Cowork, an agentic AI productivity tool used by knowledge workers to delegate multi-step tasks and generate finished work products, including reports, presentations and data analyses.
