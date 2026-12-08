@@ -1,3 +1,11 @@
+Reporting period	FRAC (Tuesday)	FRB (Thursday)
+Q4 2026	January 26, 2027	January 28, 2027
+Q1 2027	April 20, 2027	—
+Q2 2027	July 27, 2027	July 29, 2027
+Q3 2027	October 19, 2027	—
+Q4 2027	January 25, 2028	January 27, 2028
+
+
 I think the best approach is to create a standalone AIRCC Meeting Minutes Master Prompt that consolidates everything we have established over the past several months, including Caroline’s feedback, our preferred writing style, the treatment of Council challenges, and the distinction between formal pre-go-live conditions, follow-ups and independent control-side reviews.
 
 The prompt should be sufficiently self-contained that your colleague can start a completely new conversation without any previous AIRCC drafting experience and still generate minutes consistent with ours.
