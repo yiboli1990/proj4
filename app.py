@@ -1,3 +1,27 @@
+CRO Update
+
+Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW limit breach following the correction of a product setup error in the Agency CMBS portfolio.
+
+* The longstanding issue, identified as part of ongoing efforts driven by Market Risk and MRM to address discrepancies between model and trader DV01s, relates to both vendor data and GS’s consumption of the data.
+* The correction reduced interest rate risk by ~$250k/bp but resulted in a CSW limit breach, with the impact exacerbated by the CSW methodology’s treatment of negative OAS.
+* MRM is establishing an OAS monitoring report and will conduct a more detailed review of the code used to set up loan terms to identify potential similar issues across mortgage portfolios.
+
+Strats Update
+
+[E] Mortgage Agency Market Risk Limit Breach (CSW)
+
+* As part of ongoing remediation efforts following earlier interest rate risk limit (IR +50bps) breaches and discrepancies between model and trader DV01s, Strats identified a product setup error in the Agency CMBS portfolio.
+    * The issue has existed since the vendor data feed was established. The vendor reports zero caps for positions without caps, and GS’s code passes these values directly to Intex for cash flow calculations, understating projected interest payments and resulting in materially negative OAS when calibrating to market prices.
+    * Strats have corrected the issue for adjustable-rate mortgages (ARMs).
+* The correction reduced interest rate risk by ~$250k/bp but resulted in a CSW limit breach, with CSW moving from approximately +$140mm to -$40mm on the impacted positions.
+    * The impact was exacerbated by the CSW methodology, which applies relative shocks to OAS regardless of whether spreads are positive or negative, resulting in spread tightening rather than widening for positions with negative OAS.
+* MRM is establishing an OAS monitoring report to identify and investigate material positions with negative OAS and distinguish legitimate negative OAS from potential modeling or data issues.
+    * MRM will also conduct a more detailed review of the code used to set up loan terms to assess whether similar issues exist elsewhere.
+* Separately, remediation of the outstanding inverse IO modeling finding is expected to materially impact OAS for the Agency CMO portfolio. However, the CSW impact is not expected to be material given the use of additive rather than relative shocks for this portfolio.
+
+I have left the inverse IO finding out of the CRO update given the clarification that its CSW impact is not expected to be material. The remediation timeline remains unconfirmed, and the last sentence of Shipra’s response appears to be truncated.
+
+
 Thematic Finding: The medium-severity thematic finding (moderate EIR issue) relating to model inventory completeness within Prime Services Inventory Management is overdue as of November 30.
 
 * To date, Strats have declared seven new models, with another six potential models under discussion. These primarily relate to Prime Services funding projections, cost attribution and regulatory reporting.
