@@ -1,3 +1,146 @@
+Firmwide AI Risk and Controls Council
+
+December 8, 2026 — Draft Meeting Minutes
+
+1) Materials: Firmwide AI Risk and Controls Council Pack dated December 8, 2026
+
+2) Claude Cowork – Approval
+
+The presenter provided an overview of Claude Cowork, an agentic AI productivity tool that enables users to delegate multi-step tasks, directing the Council to the materials distributed. The presenter sought approval for a controlled 200-user production pilot, building on the initial approval for 50 Engineering users to perform functional testing. The pilot is intended to assess the usability, performance, business value, control effectiveness and operating model of Claude Cowork, with participation driven by divisional leadership.
+
+Decision: The Council conditionally approved the proposed 200-user pilot of Claude Cowork, subject to completion of the pre-go-live condition. The pilot is limited to read-only access to underlying data sources and the creation of draft outputs, without automated saving or distribution of outputs to external systems.
+
+Pre-Go-Live Condition:
+
+* Share the finalized list of 200 pilot users with Core Compliance and work with Core Compliance to finalize the pilot participation guidelines. Users may be enabled on a rolling basis, provided their names are shared with Core Compliance prior to enablement.
+
+Key Discussion Points:
+
+* A Tech Risk representative provided an overview of the architecture developed in collaboration with Anthropic, noting that the Cowork environment is hosted within the firm, with each user session operating within a dedicated sandbox. The representative confirmed that Tech Risk had reviewed and tested the architecture and had no blocking findings relating to the proposed pilot.
+* In response to questions regarding the data sources available during the pilot and the approach to onboarding additional connectors, the presenter explained that three MCP integrations would initially be enabled, including M365 and web search. The presenter noted that the team would prioritize previously approved MCP integrations based on feedback from the divisions, with additional integrations that have not been approved subject to the applicable governance and approval processes.
+* In response to a question regarding the expected duration of the pilot, the presenter noted that the team was targeting approximately one month, subject to the progress and outcomes of testing. The presenter confirmed that participating divisions would identify both the users and the use cases to be tested and that the team would return to AIRCC with the pilot findings and a proposal for broader production rollout.
+* A Council member raised concerns regarding the implications of broader deployment for information barriers, particularly given the complexities associated with data access across businesses. While the Council member did not consider this a concern that would preclude the proposed pilot, the importance of addressing information barrier and entitlement considerations prior to broader rollout was emphasized. The presenter agreed to engage with the relevant stakeholders on these considerations.
+* In response to a question from the Council Chairperson regarding the specific objectives of the pilot, the presenter highlighted three areas of focus: functional testing of the architecture developed in collaboration with Anthropic, validation of the features and capabilities developed for the firm’s deployment, and identification of business-driven usage patterns and requirements. The presenter explained that feedback from the divisions would inform the prioritization of additional capabilities and data sources, as well as the assessment of associated risk and control considerations.
+* The Council Chairperson noted that the proposed approval relates to an underlying platform rather than a specific use case and emphasized the importance of understanding the types of activities undertaken by users during the pilot. The Council discussed the distinction between personal productivity and the development of applications for repeated use or use by multiple individuals, noting that the latter introduces additional risks and SDLC considerations. The presenter agreed to work with divisional leadership to capture broad categories of usage, specific examples and associated risks to inform the subsequent approval request for broader rollout.
+* The presenter noted that the architecture developed for the firm reduces the potential impact of unintended agent behavior by restricting activities to individual users’ isolated environments. The Council Chairperson acknowledged the improvements to the risk profile resulting from the containment of the agentic environment and emphasized that data access and entitlement considerations would remain important areas of focus, particularly where existing user entitlements may be broader than necessary.
+* In response to a question regarding whether both read and write capabilities would be enabled during the pilot, the presenter clarified that Claude Cowork would be permitted to retrieve information and create draft outputs, but that automated saving and sending capabilities had been explicitly disabled.
+* In response to questions regarding divisional participation in the pilot, the presenter noted that no divisions were expected to be excluded and agreed to share the list of participating users. In response to a further question regarding availability in Hong Kong, the presenter explained that existing restrictions on the deployment of Anthropic’s products in Hong Kong remained applicable and that discussions with Anthropic were ongoing.
+* In response to a question regarding the guidance to be provided to pilot participants on appropriate use cases, the presenter explained that participation guidelines and training would be developed in collaboration with Compliance, including reinforcing that the pilot is intended for testing rather than production usage. Divisional leadership would also provide guidance on the categories of use cases to be tested.
+* A Council member further emphasized the importance of distinguishing personal productivity activities from repeatable business processes and end-user computing solutions, particularly where prompts, artifacts or capabilities may be shared among users. The presenter clarified that shared artifact capabilities are not within the scope of the proposed pilot.
+* A Council member requested that the list of pilot participants be shared with Core Compliance to facilitate engagement with divisional Compliance leads. It was also noted that the pilot guidelines should reinforce the existing registration requirements for repeatable business processes to mitigate the risk of users undertaking activities that fall outside the scope of personal productivity without completing the applicable governance processes. The presenter agreed to work with Core Compliance to develop the guidelines.
+* A Council member emphasized the importance of maintaining the proposed restrictions on write capabilities throughout the pilot and noted that any future proposal to enable the modification of underlying data should be brought back to AIRCC for review. The presenter reiterated that the pilot is limited to retrieving information and creating draft outputs, without automated saving or sending.
+* In response to a question regarding whether users could be enabled as their respective divisions finalize their nominations, the Council agreed that enablement could proceed on a rolling basis, provided the names of the relevant users are shared with Core Compliance prior to enablement. In response to a further question regarding accountability for maintaining the 200-user limit, the presenter confirmed that the program team would maintain a centralized list of participants, coordinate with the divisions and manage adherence to the approved limit.
+
+The Council Secretary noted that the team should coordinate with the Secretariat to determine the timing of its return to AIRCC with the pilot findings and the proposed broader rollout, and plan for the corresponding engagement with ARC.
+
+3) Podium AI – Signal Builder – Approval
+
+The presenter provided an overview of Podium Signal Builder, an agentic AI solution designed to support the development of supervisory controls within GBM’s Podium risk and control management platform, directing the Council to the materials distributed. Signal Builder enables business users, primarily within the Supervisory Risk and Control group, to define requirements and generate initial drafts of control logic, requirements documentation and test cases. The presenter explained that existing roles and responsibilities for Engineering review, testing and production implementation would remain unchanged.
+
+Decision: The Council deferred approval of Podium Signal Builder pending completion of the Architecture Review, Operational Readiness Review and Tech Risk review. The team will return to AIRCC following completion of these reviews.
+
+Follow-Ups:
+
+* Complete the Architecture Review and Operational Readiness Review (ARR/ORR) processes and the Tech Risk review, and return to AIRCC with the outcomes of these reviews.
+* Assess the need to provide guidance to development teams with agentic AI use cases in the pipeline regarding cloud-based deployment and the use of firm-approved agent runtime and sandboxing capabilities.
+
+Key Discussion Points:
+
+* In response to questions from the Council Chairperson regarding whether AI-generated code would remain subject to existing merge request and Engineering review requirements, the presenter confirmed that the existing SDLC processes would remain unchanged. Business users would be responsible for defining and refining the requirements and reviewing the initial AI-generated artifacts, while Engineering would remain responsible for submitting merge requests, performing code reviews and deploying changes to non-production and production environments through the existing governance processes.
+* In response to further questions from the Council Chairperson regarding the approach to unit and integration testing, the presenter explained that scenario-based tests could be generated as part of the AI-generated test plan to assess whether the proposed control logic produces the expected results. The presenter further noted that manual user acceptance testing would continue to be performed in a non-production environment, including reviewing the supervisory tasks generated by the control to confirm that the outputs are consistent with the business requirements.
+* In response to questions regarding how the context and capabilities of the LLM are constrained to prevent the generation of code outside the intended scope, the presenter explained that Signal Builder uses a predefined set of skills designed to generate outputs consistent with standardized Podium control development patterns. The presenter’s team further clarified that the agent’s tools are restricted to reading and writing files within its local sandbox, with no access to GitLab or the ability to execute the generated code. All generated code would be subject to Engineering review prior to being committed to GitLab.
+* In response to further questions regarding the sandboxing architecture and its alignment with the recommended GS AI Platform capabilities for agentic code generation and execution, the presenter explained that the initial deployment was proposed to operate on-premises, with each user session running within a separate Kubernetes pod. The presenter noted that the team was assessing AWS Bedrock AgentCore as part of a broader cloud migration plan for 2027.
+* In response to a question regarding the status of the Architecture Review and Operational Readiness Review, the presenter confirmed that both processes had been initiated. The Council Secretary noted that ARR/ORR would be required for the proposed use case and initially indicated that completion of these reviews would be tracked as a pre-go-live condition. The Council also discussed whether, more broadly, independent reviews should continue to run in parallel with AIRCC consideration or be completed, or be at a more advanced stage, prior to certain use cases being presented to the Council.
+* A Council member questioned whether the proposed on-premises deployment would provide meaningful acceleration compared with proceeding directly with a cloud-based implementation, particularly given that the agent would remain subject to registration and other applicable governance requirements. The Council noted that the relative merits of the proposed architecture and its alignment with recommended firmwide capabilities should be assessed through the ARR/ORR processes.
+* A Council member emphasized that Signal Builder is intended to improve the efficiency of supervisory control development, rather than operate as a general-purpose coding agent or a high-volume production system. The Council member noted that the generated code would continue to be subject to existing governance and validation processes. The presenter further noted that the potential user population was expected to be limited to approximately 50 users, with a smaller number participating in the initial pilot.
+* In response to a question regarding ongoing monitoring requirements and thresholds, with reference to the 98% result achieved during pre-go-live testing, the presenter explained that the team intended to expand its evaluations using feedback from pilot participants and additional non-deterministic testing. The presenter also discussed token usage monitoring, soft and hard capacity limits, kill switches and adversarial testing to assess whether the agent could be prompted to generate outputs outside its intended scope. The presenter noted that the testing and monitoring arrangements would continue to be refined through the independent review processes.
+* The Council Chairperson raised concerns regarding the ability of the Council to assess the risks associated with the proposed use case in the absence of the outcomes of the architecture and Tech Risk reviews. In particular, the Council Chairperson highlighted that Signal Builder enables non-Engineering users to generate code that is subsequently incorporated into the SDLC process, and that the appropriateness of the proposed controls depends materially on the underlying architecture, data access and technical safeguards.
+* A Tech Risk representative raised concerns regarding the proposed on-premises agent runtime, noting the absence of an approved on-premises sandboxing solution and the importance of utilizing firm-approved cloud-based agent runtime capabilities for new developments. The presenter explained that development of Signal Builder had commenced before the recommended cloud-based capabilities were fully available and that the team had subsequently been assessing these capabilities.
+* The Council discussed the broader implications of the architectural concerns for other agentic AI use cases currently under development. A Council member emphasized the importance of establishing a consistent position on the use of on-premises versus cloud-based agent runtime capabilities and communicating any applicable guidance to development teams in a timely manner to avoid unnecessary development and remediation efforts.
+* Following further discussion regarding whether conditional approval could be granted, the Council Chairperson noted that a significant proportion of the risks associated with the proposed use case would be assessed through the outstanding architecture and Tech Risk reviews and that the Council was therefore not in a position to approve the use case at this stage. The presenter confirmed that the relevant reviews had been initiated and agreed to return to AIRCC with the outcomes once available.
+
+The Council Secretary confirmed that the outstanding reviews and the team’s return to AIRCC would be recorded as follow-up actions.
+
+4) Internal Audit Update – Discussion
+
+Internal Audit provided an overview of its 2026 AI-related audit activities, key thematic findings and baseline audit plan for 2027, directing the Council to the materials distributed. Internal Audit noted that the 2027 audit plan remains risk-responsive and may be adjusted as the firm’s AI risk and control environment evolves.
+
+Key Discussion Points:
+
+* Internal Audit noted that 32 AI-related issues had been identified across its 2026 audits, comprising nine high-rated issues and 23 moderate-rated issues. Six key themes were identified across these issues:
+    * Agentic AI governance: Completion of recommendations arising from the significant new technology assessment, including establishing a firmwide agent inventory, strengthening agent-specific identity and access controls, and implementing end-to-end monitoring and execution safeguards.
+    * Platform safeguards and guardrails: Instances where required vendor safety filters had not been enabled for certain production AI applications on the GS AI Platform, in accordance with AIRCC requirements.
+    * Data protection: Gaps in the classification and protection of sensitive information, including the retention of sensitive information within logs and supporting platforms.
+    * Third-party risk: Instances where assessments of external AI providers had not fully addressed the security practices and risks associated with the AI components of the services prior to use.
+    * Change management evidence: Inconsistent retention of evidence supporting the testing of changes to AI solutions and instances of configuration change access that was not commensurate with users’ responsibilities.
+    * Training, access and application risk profiles: Instances of user access not aligned with job responsibilities or AIRCC approval parameters, required training not being completed prior to access enablement, and inaccurate application risk profiles.
+* Internal Audit noted that the majority of the high-rated issues identified during 2026 had been closed. In particular, the significant finding relating to agentic AI governance had recently been closed, with certain components undergoing audit validation and further work continuing into 2027. Internal Audit emphasized the importance of continued engagement with the relevant teams regarding the adequacy and timeliness of remediation activities.
+* Internal Audit noted that it was assessing the recently released OCC AI framework against its existing AI audit strategy and work program to identify opportunities to further align its coverage with supervisory expectations. Internal Audit highlighted the importance of coordinating with management and the first- and second-line teams undertaking similar assessments.
+* Internal Audit outlined three primary areas of focus for its 2027 baseline audit plan:
+    * AI governance: Continued assessment of the firm’s AI governance framework, policies and standards, agentic AI adoption and oversight, second-line oversight, RCSA and Risk Appetite Statement metrics.
+    * AI platforms, central services and data: Assessment of shared AI infrastructure and services, including central AI platforms, agent runtime, the LLM Gateway, data integrations, platform safeguards, resilience and third-party dependencies.
+    * Divisional governance and individual use cases: Assessment of the implementation of AI governance requirements across divisions, including use case approval, deployment, monitoring and ongoing management of established and emerging agentic AI solutions.
+* Internal Audit also highlighted four targeted thematic reviews planned for 2027, covering AI solution safeguards, the agentic software development lifecycle, AI resilience and AI-specific cybersecurity risks, including threat detection and monitoring.
+* The Council Secretary noted that management was conducting an assessment against the Financial Stability Board’s (FSB) AI report and would subsequently undertake an assessment against the OCC AI framework. The Council Secretary noted that the outcomes would be shared with Internal Audit and presented to AIRCC.
+* In response to a question regarding whether Internal Audit had identified any areas requiring prioritization ahead of the CCR7 supervisory examination in June 2027, Internal Audit noted that its existing coverage of agentic AI and AI-related cybersecurity risks would continue into 2027. Internal Audit highlighted that AI-specific cybersecurity threat detection and monitoring had been included in its audit plan in consideration of CCR7 and confirmed that the relevant reviews would be scheduled for the first half of 2027. Internal Audit emphasized the importance of continued coordination with management to ensure alignment of the respective assessment activities and plans.
+
+5) RCSA Approach for Controls in the Firmwide Standard on Artificial Intelligence – Posting
+
+The presenter provided a verbal update on the proposed RCSA approach for controls associated with the Firmwide AI Policy and Standard, following the previous posting to the Council regarding the inherent risk assessment approach.
+
+The presenter explained that, in response to feedback from the divisions, a coordinated central approach was being developed for the representation of AI-related controls and the provision of assessment guidance to promote consistency in control self-assessments across the firm. Under the proposed approach, many of the controls would be assessed with reference to individual AI use cases, while certain other controls would be assessed more centrally.
+
+The presenter noted that the approach was being finalized and that further details and assessment guidance would be circulated to Council members later in the week, with any subsequent questions to be addressed offline.
+
+Pre-go-live conditions and follow-up tracker
+
+The most important distinction in this meeting is that Claude Cowork was conditionally approved, whereas Podium Signal Builder was not approved. Although ARR/ORR was initially discussed as a pre-go-live condition for Podium, the Council subsequently determined that approval should be deferred.
+
+Use case	Type	Action
+Claude Cowork	Pre-go-live condition	Share the finalized list of 200 pilot users with Core Compliance and work with Core Compliance to finalize the pilot participation guidelines. Users may be enabled on a rolling basis following notification to Core Compliance.
+Podium Signal Builder	Follow-up	Complete ARR/ORR and Tech Risk review and return to AIRCC with the review outcomes.
+Podium Signal Builder	Firmwide follow-up	Assess the need to provide guidance to development teams regarding cloud-based deployment and firm-approved agent runtime and sandboxing capabilities.
+
+Suggested action owners
+
+Action	Suggested owner
+Cowork pilot user list	Archana Vemulapalli / Program Team
+Cowork participation guidelines	Archana Vemulapalli / Core Compliance
+Podium independent reviews and return to AIRCC	Podium Signal Builder Team
+Firmwide agent runtime guidance	Tech Risk / AI Platform / AIRCC Secretariat
+
+These are suggested owners based on the discussion rather than formally confirmed assignments.
+
+Important drafting considerations
+
+I have deliberately preserved the following nuances in the minutes.
+
+Topic	Treatment in the minutes
+Cowork approval	Limited to the controlled 200-user pilot, rather than General Availability.
+Cowork pre-go-live condition	One consolidated condition covering both the user list and participation guidelines, consistent with Caroline’s closing summary.
+Rolling enablement	Explicitly captured that the entire list of 200 users does not need to be finalized before individual users can be enabled.
+Information barriers	Recorded as a consideration for broader rollout, rather than a formal condition for the pilot.
+Personal productivity	Captured Michael’s distinction between personal productivity and the development of repeatable or shared applications subject to additional governance.
+Cowork write capabilities	Distinguished creating draft outputs within Cowork from modifying underlying data or automatically saving and sending outputs.
+Podium approval	Deferred approval, rather than conditional approval.
+Podium ARR/ORR	Captured the initial discussion of a pre-go-live condition, followed by the Council’s final decision to defer approval.
+On-premises architecture	Did not conclude that AIRCC has established a blanket prohibition on all on-premises AI development. The broader guidance remains a follow-up.
+Parallel independent reviews	Did not imply that AIRCC has changed its existing process for all use cases. The Council discussed whether certain higher-risk use cases should complete relevant reviews before AIRCC consideration.
+Internal Audit	Distinguished closure of the significant agentic AI governance finding from ongoing audit validation and further work.
+RCSA	Treated as a verbal posting for awareness, not approval of a finalized assessment methodology.
+
+Items I would confirm before finalizing
+
+* Cowork MCP integrations: M365 and web search were clearly identified. The third integration was referred to as LMS MCP, but I have not named it in the minutes because the precise terminology is unclear.
+* Podium’s 98% testing result: The discussion did not clearly establish the precise performance metric. I have therefore referred to it as a testing result rather than definitively describing it as model accuracy.
+* Podium model validation status: Although several independent review processes were discussed, MRM’s precise status was not explicitly confirmed at the conclusion. I have not added an unsupported review status.
+* Cowork ARC engagement: Caroline indicated that ARC engagement should be planned alongside the subsequent AIRCC consideration. I have recorded this as part of the closing discussion rather than as a separate formal follow-up.
+
+I would particularly retain the detailed discussion under Podium Signal Builder regarding on-premises architecture and the sequencing of independent reviews. This was not simply a challenge concerning one use case; it raised a potentially broader governance consideration for other agentic AI solutions currently in the AIRCC pipeline.
+
+
+
+
 Reporting period	FRAC (Tuesday)	FRB (Thursday)
 Q4 2026	January 26, 2027	January 28, 2027
 Q1 2027	April 20, 2027	—
