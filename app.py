@@ -1,3 +1,17 @@
+AIRCC conditionally approved
+
+* Claude Cowork, an agentic AI productivity tool used by knowledge workers to delegate multi-step tasks and generate finished work products, including reports, presentations and data analyses.
+    * Approval is limited to a controlled 200-user pilot, with read-only data access and draft generation capabilities.
+
+AIRCC deferred approval
+
+* Podium AI – Signal Builder (GBM), an agentic AI model used by Supervisory Risk and Control teams to streamline supervisory control development by generating requirements, initial control logic and test cases, with existing Engineering review and approval processes unchanged.
+    * Approval is deferred pending completion of ARR/ORR and Tech Risk review.
+
+I have separated the two models by approval status and omitted model tiers and validation status as these were not explicitly confirmed during the meeting.
+
+
+
 Firmwide AI Risk and Controls Council
 
 December 8, 2026 — Draft Meeting Minutes
