@@ -1,3 +1,13 @@
+Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW model methodology following a CSW limit breach triggered by the correction of a longstanding product setup error in the Agency CMBS portfolio.
+
+* The error was identified by GBM Strats as part of ongoing efforts driven by Market Risk and MRM to address discrepancies between desk and modeled interest rate sensitivities following earlier IR +50bps limit breaches.
+* The error, which relates to both vendor data and GS’s consumption of the data, resulted in incorrect cash flow projections and materially negative option-adjusted spreads (OAS).
+* The correction resulted in CSW moving from approximately +$140mm to -$40mm on the impacted positions, triggering a limit breach. The impact was exacerbated by the CSW model methodology, which applies relative shocks to OAS, resulting in spread tightening rather than widening for positions with negative OAS.
+* MRM is assessing whether similar issues exist across other mortgage positions and establishing an OAS monitoring report to identify and investigate material positions with negative OAS.
+
+
+
+
 I would address Caroline’s comments by making the Index Options finding more intuitive, restructuring the Mortgage Agency update to explain the sequence of events and the model risk implications, adding context on the LMP migration, and leveraging the Board materials for the policy changes.
 
 Below are the revised sections, with substantive changes bolded for ease of review.
