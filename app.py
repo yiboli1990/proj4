@@ -1,3 +1,38 @@
+I reviewed the final RBI guidance. I would focus the CRO update on the favorable outcomes of GS’s advocacy and avoid implying that program uplifts are necessary before completing the assessment.
+
+Revised CRO Update
+
+New Model Risk Guidance from Reserve Bank of India (RBI): RBI issued its final model risk management guidance, incorporating GS’s advocacy points on the model definition and local entity oversight.
+
+* The final guidance excludes purely deterministic rule-based tools from the model definition and permits foreign banks to leverage existing firmwide model risk frameworks, subject to meeting RBI’s expectations.
+* MRM is assessing alignment of the firm’s existing model risk and AI governance frameworks with the final guidance.
+
+Addressing Caroline’s comments
+
+1. Do we expect program uplifts?
+
+I would not suggest that program uplifts are anticipated at this stage. The final guidance is more accommodating of centralized model risk frameworks. However, there are a few areas worth confirming with Anirban:
+
+* Board approval of the MRM Policy, particularly given the firm’s transition from BRC to ERC approval.
+* Applicability of the centralized framework provision to the relevant GS India entities, as the provision specifically refers to foreign banks.
+* Senior management committee approval of high-risk models, GenAI models and models approved with exceptions. rbi.org.in +1
+
+If Anirban confirms that no material changes are anticipated, I would strengthen the last bullet to:
+
+MRM is assessing alignment with the final guidance, with no material changes to the existing model risk framework anticipated.
+
+2. What does the AI terminology mean practically?
+
+The changes go beyond terminology. The final guidance explicitly addresses risks associated with GenAI and agentic AI, including hallucinations, output variability, autonomous actions, access permissions, cybersecurity and human oversight. rbi.org.in
+
+These expectations appear broadly consistent with the firm’s existing AI governance framework, although formal alignment remains to be confirmed.
+
+I would omit the AI terminology point from the CRO update unless MRM identifies a specific implication for the firm’s existing controls. Simply mentioning that the definition has been sharpened does not convey a meaningful development to Alex.
+
+Source: RBI – Final Guidance on Regulatory Principles for Model Risk Management, December 3, 2026⁠￼.
+
+
+
 * MRM approved significant enhancements to the IRP Black Submodel (GBM Public, Tier 1), introducing a new analytical approach for pricing USD vanilla interest rate options and calibrating models for other interest rate products sensitive to volatility.
     * The enhancement marks the culmination of a three-year development effort, improving pricing accuracy and consistency between pricing and risk calculations, enabling more precise risk attribution and hedging.
     * MRM developed two independent benchmark models and additional analytical tools to assess limitations in the existing model. MRM’s analysis identified instability in the proposed methodology under high volatility conditions, driving further enhancements to the methodology prior to approval.
