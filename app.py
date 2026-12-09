@@ -1,4 +1,13 @@
-    The error related to both vendor data and GS’s consumption of the data, resulting in incorrect cash flow projections and negative OAS.
+* MRM approved significant enhancements to the IRP Black Submodel (GBM Public, Tier 1), introducing a new analytical approach for pricing USD vanilla interest rate options and calibrating models for other interest rate products sensitive to volatility.
+    * The enhancement marks the culmination of a three-year development effort, improving pricing accuracy and consistency between pricing and risk calculations, enabling more precise risk attribution and hedging.
+    * MRM developed two independent benchmark models and additional analytical tools to assess limitations in the existing model. MRM’s analysis identified instability in the proposed methodology under high volatility conditions, driving further enhancements to the methodology prior to approval.
+
+The last bullet now highlights MRM’s concrete technical contributions and demonstrates how independent validation directly improved the final model.
+
+
+
+
+The error related to both vendor data and GS’s consumption of the data, resulting in incorrect cash flow projections and negative OAS.
 * The correction resulted in CSW moving from ~$140mm to -$40mm on the impacted positions, with the impact exacerbated by the CSW model’s use of relative shocks on negative OAS.
 
 
