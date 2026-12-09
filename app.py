@@ -1,3 +1,64 @@
+I would address Caroline’s comments by making the Index Options finding more intuitive, restructuring the Mortgage Agency update to explain the sequence of events and the model risk implications, adding context on the LMP migration, and leveraging the Board materials for the policy changes.
+
+Below are the revised sections, with substantive changes bolded for ease of review.
+
+1. FRTB
+
+FRTB: Completed validation of FRTB SA models for EMEA entities, including approvals of:
+
+* Eight FRTB-SA capital models (The Core Eng, Tier 1) and a qualitative approach (The Core Eng, Tier A), ahead of PRA, ECB and Banco Central do Brasil go-live in 2027.
+    * Outstanding medium-severity findings relate to methodology, assumptions, data completeness, ongoing monitoring and documentation.
+* Seven SA-CVA capital models (The Core Eng, Tier 1) ahead of PRA go-live in January 2027.
+    * Outstanding medium-severity findings relate to incomplete risk-factor sensitivities, wrong-way risk and SIMM projection simplifications, ongoing monitoring, and calibration deficiencies.
+* Ten CVA pricing models (GBM Public, Tier 1), expanding SA-CVA coverage to products that would otherwise be subject to the Basic Approach, with ~$8bn expected RWA reduction.
+    * One high-severity finding relating to incorrect modeling of option exercise decisions in the Index Options CVA model was remediated prior to approval.
+* Validation efforts are now shifting towards the FRB scope and FRTB Internal Models Approach (IMA).
+
+The revised finding description captures the underlying modeling deficiency without going into the technical details of the proportion of non-exercise simulation paths varying over time.
+
+2. Mortgage Agency Pricing Model
+
+I would restructure this section to lead with the product setup error and its implications for the CSW methodology, rather than stating that MRM is reviewing a limit breach.
+
+Mortgage Agency Pricing Model (GBM Public, Tier 1): A recent correction of a longstanding product setup error in the Agency CMBS portfolio resulted in a CSW limit breach, highlighting a limitation in the CSW model methodology.
+
+* The error was identified by GBM Strats as part of ongoing efforts driven by Market Risk and MRM to address discrepancies between desk and modeled interest rate sensitivities following earlier IR +50bps limit breaches.
+* The error, which relates to both vendor data and GS’s consumption of the data, resulted in incorrect cash flow projections and materially negative option-adjusted spreads (OAS).
+* The correction resulted in CSW moving from approximately +$140mm to -$40mm on the impacted positions, triggering a limit breach. The impact was exacerbated by the CSW methodology, which applies relative shocks to OAS, resulting in spread tightening rather than widening for positions with negative OAS.
+* MRM is assessing whether similar issues exist across other mortgage positions, including a review of the code used to set up loan terms, and establishing an OAS monitoring report to identify and investigate material positions with negative OAS.
+
+I removed the $250k/bp reduction in interest rate risk because the more relevant information for the CRO is the impact on CSW and the underlying methodological limitation. The earlier interest rate limit breaches are retained to explain why the issue was investigated.
+
+3. Liquidity Metrics Platform (LMP)
+
+Liquidity Metrics Platform (LMP): MRM approved the LMP Collateral Allocator and LMP DESCIFR models (The Core Eng, Tier 1), marking the completion of all four models/QAs planned for the LMP migration this year, which involves transitioning existing Slang-based liquidity risk and regulatory reporting calculations to a Python-based platform.
+
+* All ten high-severity findings relating to inconsistent logic between Slang- and Python-based implementations were remediated prior to approval.
+
+I would confirm the description of the LMP migration with the validation team, particularly whether its broader objective extends beyond the technology migration from Slang to Python.
+
+4. Model Control Framework Enhancements
+
+The Model Risk Control Committee (MRCC) approved the proposed changes to the model control framework in response to revised MRM guidance (SR 26-2), with the Policy subject to ERC approval next week.
+
+* Under the revised framework, the Firmwide Policy on Model Control will be subject to approval by the Enterprise Risk Committee (ERC) instead of the Board Risk Committee (BRC). Other key changes relate to model risk tiering, further tailoring of annual review and lower-tier model requirements, and alignment of CCAR model revalidation requirements with those of other Tier 1 models.
+* Changes to CCAR revalidation requirements will be implemented in the coming cycle; other validation-related changes are subject to PRA pre-notification.
+
+Items to confirm before sending back to Caroline
+
+There are three points I would verify:
+
+* Mortgage Agency: Whether MRM is formally reviewing the CSW methodology itself, in addition to investigating negative OAS positions. The current information supports identifying a methodological limitation but does not explicitly confirm a broader methodology review.
+* LMP: Confirm the description of the migration and its business objectives.
+* FRTB: The introductory statement refers to EMEA entities, but the scope now includes Banco Central do Brasil. I would consider changing the opening to “Completed validation of FRTB SA models ahead of international regulatory go-lives in 2027, including approvals of:” to reflect the broader geographic scope.
+
+
+
+
+
+
+
+
 Hi Caroline, just a quick update. I’ve been trying to secure a visa interview for my trip to China but unfortunately haven’t been able to get an appointment due to limited capacity. I’ve decided to cancel my trip and will be in the office through next Thursday. I’ll also remain reachable throughout the holiday season.
 
 
