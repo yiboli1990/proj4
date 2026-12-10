@@ -1,3 +1,7 @@
+EMBASSY OF P.R.CHINA
+IN THE UNITED STATES OF AMERICA
+
+
 GBM Strats identified the error while addressing discrepancies between desk and modeled risk following earlier IR +50bps limit breaches. The error in vendor data and its consumption by GS resulted in incorrect cash flow projections and negative OAS, with the correction moving CSW from ~$140mm to -$40mm on the impacted positions.
 
 
