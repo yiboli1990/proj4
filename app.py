@@ -1,3 +1,7 @@
+I plan to stay at a hotel in central London throughout my visit. I have not yet finalised my accommodation arrangements and will book a hotel once my visa is approved and my travel dates are confirmed.
+
+
+
 I plan to spend part of my year end holiday visiting London and exploring its historical landmarks, museums and cultural attractions. During my stay I also intend to attend a US visa renewal appointment at the US Embassy in London. I plan to return to the United States following my visit to resume my employment with Goldman Sachs.
 
 
