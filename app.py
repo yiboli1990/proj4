@@ -1,3 +1,7 @@
+GBM Strats identified the error while addressing discrepancies between desk and modeled risk following earlier IR +50bps limit breaches. The error in vendor data and its consumption by GS resulted in incorrect cash flow projections and negative OAS, with the correction moving CSW from ~$140mm to -$40mm on the impacted positions.
+
+
+
 1. Mortgage Agency Pricing Model
 
 Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW model methodology following a CSW limit breach triggered by the correction of a product setup error in the Agency CMBS portfolio.
