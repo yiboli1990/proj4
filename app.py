@@ -1,3 +1,8 @@
+I plan to spend part of my year end holiday visiting London and exploring its historical landmarks, museums and cultural attractions. During my stay I also intend to attend a US visa renewal appointment at the US Embassy in London. I plan to return to the United States following my visit to resume my employment with Goldman Sachs.
+
+
+
+
 I evaluate model development and validation processes for pricing models and market risk models and credit risk models and regulatory capital models and stress testing models and prepare reports for senior management and regulatory authorities
 
 
