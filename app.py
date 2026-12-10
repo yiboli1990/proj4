@@ -1,3 +1,41 @@
+For your Goldman Sachs employment verification letter supporting your UK Standard Visitor visa application, I recommend addressing it to UK Visas and Immigration (UKVI), which is responsible for deciding your visa application.
+
+Recipient information
+
+Field	Information to enter
+Recipient Name	Entry Clearance Officer
+Recipient Company	UK Visas and Immigration (Home Office)
+Recipient Address	2 Marsham Street
+City	London
+State/Province	Greater London
+Country	United Kingdom
+Postal Code	SW1P 4DF
+
+I verified this address against the official UK Visas and Immigration website⁠￼. GOV.UK
+
+This is the official Home Office address, rather than a confirmed address of your individual visa caseworker. UKVI does not prescribe a specific recipient address for employment verification letters.
+
+Employment verification letter contents
+
+If the Goldman Sachs system allows you to customize the information included, select the following:
+
+* Employee name: Yibo Li
+* Employer: Goldman Sachs & Co. LLC
+* Employment status: Active, full-time
+* Employment start date: June 21, 2022
+* Job title: Vice President
+* Annual base salary: USD 188,000
+* Annual bonus: Include if available
+* Employer contact information: Include
+
+The UK government’s official supporting document guidance specifically recommends an employer letter confirming employment start date, salary, role and company contact details. GOV.UK
+
+Make sure you generate the employment verification letter with compensation information, rather than the standard employment-only verification letter.
+
+You can then upload the letter alongside your payslips and bank statements. You do not need to physically mail the letter to London.
+
+
+
 I plan to stay at a hotel in central London throughout my visit. I have not yet finalised my accommodation arrangements and will book a hotel once my visa is approved and my travel dates are confirmed.
 
 
