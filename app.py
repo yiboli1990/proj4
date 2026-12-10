@@ -1,3 +1,23 @@
+1. Mortgage Agency Pricing Model
+
+Mortgage Agency Pricing Model (GBM Public, Tier 1): MRM is reviewing the CSW model methodology following a CSW limit breach triggered by the correction of a product setup error in the Agency CMBS portfolio.
+
+* The error, identified by GBM Strats while addressing discrepancies between desk and modeled risk following earlier IR +50bps limit breaches, related to both vendor data and GS’s consumption of the data, resulting in incorrect cash flow projections and negative OAS. The correction resulted in CSW moving from ~$140mm to -$40mm on the impacted positions.
+* MRM is assessing both the underlying causes of negative OAS across mortgage pricing models, including establishing an OAS monitoring report, and the appropriateness of the CSW model’s use of relative shocks when spreads are negative.
+
+2. Liquidity Metrics Platform (LMP) – Move to Top of Mind
+
+Liquidity Metrics Platform (LMP): MRM approved the LMP Collateral Allocator and LMP DESCIFR models (The Core Eng, Tier 1), marking the completion of all four models/QAs planned for the LMP migration this year.
+
+* The migration involves reimplementing existing liquidity risk models from Slang into Python.
+* The validation represented a significant effort involving [X] MRM validators across [X] teams over [X] months, with approximately [X] person-months of validation effort.
+* All ten high-severity findings relating to inconsistent logic between Slang- and Python-based implementations were remediated prior to approval.
+
+For LMP, I would prioritize obtaining the total number of validators, duration of the validation and estimated person-months of effort to demonstrate the scale of MRM’s contribution.
+
+
+
+
 I reviewed the final RBI guidance. I would focus the CRO update on the favorable outcomes of GS’s advocacy and avoid implying that program uplifts are necessary before completing the assessment.
 
 Revised CRO Update
