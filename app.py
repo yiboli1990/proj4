@@ -1,3 +1,7 @@
+I am responsible for evaluating the bank’s model development and validation processes, including pricing, market and credit risk, regulatory capital and stress testing models, and preparing reports for senior management and regulatory authorities.
+
+
+
 EMBASSY OF P.R.CHINA
 IN THE UNITED STATES OF AMERICA
 
