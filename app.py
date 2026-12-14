@@ -1,3 +1,15 @@
+- Risk Insights Agentic Models (The Core Eng, Tier 2), developed as part of the OneGS 3.0 ERM workstream for use by Liquidity, Market and Credit Risk specialists to retrieve and explain changes in risk metrics.
+
+* All high-severity findings, primarily relating to the accuracy and completeness of risk metric outputs, data access controls, and adequacy of model testing and change controls, were remediated prior to approval.
+* Outstanding medium-severity findings primarily relate to data quality and timeliness, reconciliation with official risk metrics, and enhancements to model testing and ongoing monitoring.
+
+I think this better conveys the material improvements driven by MRM’s validation without going into individual model deficiencies.
+
+One point to confirm: the materials contain the Liquidity validation summary twice, rather than the Market validation summary. The closure of all high-severity findings is confirmed for Liquidity and Credit, but the Market findings should be verified before distribution.
+
+
+
+
 AI Model Validation Activities
 
 MRM approved:
