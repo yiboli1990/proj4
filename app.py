@@ -1,3 +1,31 @@
+AI Model Validation Activities
+
+MRM approved:
+
+* Risk Insights Agentic Models (The Core Eng, Tier 2), developed as part of the OneGS 3.0 ERM workstream for use by Liquidity, Market and Credit Risk specialists to retrieve and explain changes in risk metrics.
+    * MRM’s independent testing identified material deficiencies across the Liquidity and Credit Risk models, including handling of missing data, data access controls, data sourcing and insufficient test coverage. All ten high-severity findings raised across the two models were remediated prior to approval.
+    * Following remediation, the Credit Risk model’s pass rate on tests targeting four identified defects improved from 24% to 100%. The Liquidity Risk model exceeded the 90% acceptance threshold in MRM’s independent testing.
+    * Outstanding findings primarily relate to data completeness and accuracy, model testing, ongoing monitoring and reconciliation to official risk metrics.
+* Pia External (AWM, Tier 2), an AI-assisted portfolio analyzer providing third-party wealth advisors with access to AWM’s existing portfolio analysis tools, with an initial rollout to two US registered investment adviser (RIA) firms covering 30–40 users.
+    * MRM’s independent testing demonstrated that the proportion of incorrect factual statements improved from 5% to 1–2% during validation, well within the 10% acceptance threshold.
+    * MRM identified deficiencies relating to system prompt leakage and out-of-scope responses, which were largely remediated prior to approval, with residual out-of-scope behavior deemed acceptable by Legal and Compliance for the initial rollout.
+    * The planned broader rollout in January 2027 is subject to further MRM review and confirmation from Legal and Compliance.
+* CSG AI Deal Structuring (GBM Private, Tier 3), an agentic AI model within Banker Copilot used by Capital Solutions Group bankers to retrieve and analyze securitization deal information, including collateral performance, transaction terms and market pricing.
+    * Four medium-severity findings remain outstanding relating to model testing, ongoing monitoring, documentation and justification of model parameter selection.
+* Enhancements to Wealth AI (AWM, Tier 2), introducing three new agentic AI capabilities (Advisor, Prospecting and Management Copilots) to support PWM advisors and management teams, expanding the platform beyond its original content retrieval and summarization capabilities.
+    * MRM conducted independent testing across the three agents, focusing on task completion, accuracy, tool selection, planning efficiency and hallucinations.
+* GS AI Smart Model Router (Engineering, Tier 2), which automatically routes prompts in GS AI Assistant to the most appropriate LLM based on expected response quality, latency and cost, with the objective of reducing the firm’s LLM usage costs.
+    * MRM’s independent testing demonstrated that the model achieves a better trade-off between response quality and cost than relying on any individual LLM at a comparable average cost per query.
+
+A few points to confirm before distribution:
+
+* Risk Insights – Market: The Liquidity validation summary was provided twice. We should obtain the Market validation results, particularly any material findings and remediation actions. For Credit, the broader independent testing achieved 77% against an 85% target; approval is limited to analysis support, with figures used for decisions checked against published reports.
+* Wealth AI: We should obtain the quantitative validation results and outstanding findings to strengthen the second bullet. The EQS Agent is excluded from this validation and will be reviewed separately.
+* Smart Model Router: Actual cost savings have not been quantified in the materials. If available, an estimated percentage reduction in LLM costs would be particularly valuable for the CRO update.
+
+
+
+
 AIRCC approved:
 
 * EQS Agent within GS AI – Wealth, enabling approximately 85 Cross Markets and Equity Structuring users to price OTC equity products through natural-language requests leveraging existing pricing services, with an initial pilot of 15 users.
