@@ -1,3 +1,14 @@
+AIRCC approved:
+
+* EQS Agent within GS AI – Wealth, enabling approximately 85 Cross Markets and Equity Structuring users to price OTC equity products through natural-language requests leveraging existing pricing services, with an initial pilot of 15 users.
+* Phase 2 of AskHCM, expanding the AI-enabled HCM assistant from an HCM-only pilot to firmwide use, providing employees with access to HCM policy guidance, personalized information, self-service capabilities and routing to human support.
+* Argus, an AI-based surveillance model used to identify potentially unapproved uses of GenAI for business decision-making by matching user prompts against registered use cases in AirHub and generating alerts for Compliance review, initially covering GS AI Assistant with subsequent expansion to other AI platforms.
+
+I have omitted the divisions and model risk tiers as they were not specified in the materials.
+
+
+
+
 For your Goldman Sachs employment verification letter supporting your UK Standard Visitor visa application, I recommend addressing it to UK Visas and Immigration (UKVI), which is responsible for deciding your visa application.
 
 Recipient information
