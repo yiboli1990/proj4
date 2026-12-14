@@ -1,5 +1,14 @@
 - Risk Insights Agentic Models (The Core Eng, Tier 2), developed as part of the OneGS 3.0 ERM workstream for use by Liquidity, Market and Credit Risk specialists to retrieve and explain changes in risk metrics.
 
+* All 16 high-severity findings relating to data sourcing and handling of missing data and tool failures, accuracy of risk metrics and stress scenario analysis, data access controls, long-term memory risks, and model testing and change controls were remediated prior to approval.
+* Outstanding medium-severity findings primarily relate to accuracy and consistency of model outputs, disclosure of data and output limitations to users, reconciliation with official risk metrics, and enhancements to model testing and ongoing monitoring.
+
+This now incorporates all three validation summaries. The 16 high-severity findings comprise six for Market Risk, five for Credit Risk and five for Liquidity Risk.
+
+
+
+- Risk Insights Agentic Models (The Core Eng, Tier 2), developed as part of the OneGS 3.0 ERM workstream for use by Liquidity, Market and Credit Risk specialists to retrieve and explain changes in risk metrics.
+
 * All high-severity findings, primarily relating to the accuracy and completeness of risk metric outputs, data access controls, and adequacy of model testing and change controls, were remediated prior to approval.
 * Outstanding medium-severity findings primarily relate to data quality and timeliness, reconciliation with official risk metrics, and enhancements to model testing and ongoing monitoring.
 
