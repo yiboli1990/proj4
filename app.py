@@ -1,3 +1,8 @@
+        The enhancement is intended to improve the quality, consistency and timeliness of validation documentation while reducing the time validators spend on documentation updates.
+    * This supports the maintenance of approximately [X] pages of validation documentation across the firm’s inventory of 3,000+ models.
+    * The initial pilot is limited to MRM Managers and Product Leads, with broader rollout across MRM targeted for January 2027
+
+
 I would make the following changes to address Caroline’s comments, particularly emphasizing the quality and consistency of validation documentation rather than potential time savings, and distinguishing the specific high- and medium-severity findings for Liquidity Review AI.
 
 1. Revised CRO update
