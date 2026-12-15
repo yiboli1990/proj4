@@ -1,3 +1,12 @@
+* Claude Cowork (Engineering), an agentic AI productivity tool used by knowledge workers to delegate multi-step tasks, conduct analyses and generate finished work products.
+    * AIRCC conditionally approved a 200-user production pilot across divisions, limited to read-only data access and draft generation, without automated saving or sending.
+    * Pre-go-live condition: Share the list of pilot users with Core Compliance and finalize participation guidelines in collaboration with Core Compliance.
+    * Tech Risk identified no blocking findings. The team will return to AIRCC with pilot results, including usage patterns, business value and control effectiveness, before seeking approval for broader rollout.
+
+MRM validation status was not explicitly discussed during the meeting, so I have omitted it.
+
+
+
 AIRCC approved
 
 * EQS Agent, an extension to Wealth AI – Content Copilot (AWM), used by Cross Markets and Equity Structuring teams to obtain indicative pricing for selected OTC equity products through natural-language requests.
