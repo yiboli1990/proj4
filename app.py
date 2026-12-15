@@ -1,3 +1,13 @@
+MRM AI Initiatives
+
+* MRM released a new pilot version of ValDoc Assistant, expanding its capabilities from drafting new validation documents to enabling agentic edits to existing documents.
+    * Based on new model documentation, validation analysis and findings, AI agents identify relevant sections, draft revisions and incorporate changes into existing validation documents for MRM review.
+    * The enhancement has the potential to streamline tens of thousands of documentation updates annually across the firm’s inventory of 3,000+ models.
+    * The initial pilot is limited to MRM Managers and Project Leads, with broader rollout across MRM targeted for January 2027 following pilot feedback.
+
+
+
+
 - All 16 high-severity findings relating to data handling, accuracy of risk metrics, data access controls, agent memory, and model testing and change controls were remediated prior to approval.
 
 
