@@ -1,3 +1,199 @@
+For the December 15 AIRCC meeting, I have applied our established drafting conventions, particularly:
+
+* Frequent and natural use of “In response to a question regarding…” to capture Council questions and substantive responses.
+* Strict chronological ordering of Key Discussion Points.
+* Greater emphasis on Council challenges than presentation walkthroughs.
+* Alignment of formal pre-go-live conditions and follow-ups with Caroline’s closing summary.
+* Clear distinctions between AIRCC approval conditions, independent control-side reviews and existing governance requirements.
+* Precise wording regarding approval scope, existing controls, proposed enhancements and outstanding risks.
+
+The three particularly important governance discussions in this meeting are the functional monitoring of EQS Agent, the interpretation of AskHCM’s testing results and the limitations of Argus in identifying unregistered recurring business processes.
+
+Firmwide AI Risk and Controls Council
+
+December 15, 2026 — Draft Meeting Minutes
+
+1) Materials: Firmwide AI Risk and Controls Council Pack dated December 15, 2026
+
+2) Wealth AI – Content Copilot – Approval of Extension
+
+The presenter provided an overview of the proposed extension to GS AI – Wealth: Content Copilot, directing the Council to the materials distributed. The extension, referred to as EQS Agent, enables experienced product specialists to submit indicative pricing requests for selected over-the-counter equity products and limit-order structures through natural-language queries. The presenter sought approval for a phased rollout to approximately 85 users across the Cross Markets and Equity Structuring teams, beginning with a controlled production pilot of 15 users. The presenter clarified that the proposed extension is limited to indicative pricing and does not include trade execution or access by advisor teams.
+
+Decision: The Council approved the proposed extension to Wealth AI – Content Copilot, as outlined in the materials.
+
+Follow-Up:
+
+* Engage with Platform Engineering to review component registration and alignment with the updated agent specification.
+
+Key Discussion Points:
+
+* In response to questions from the Council Chairperson regarding the underlying pricing methodology and whether the relevant products are traded with internal or external counterparties, the presenter explained that PWM currently trades OTC derivatives with GBM desks and leverages existing pricing infrastructure, including GBM analytics and market data. The presenter clarified that pricing for Buy-Below-Market (BBM) and Sell-Above-Market (SAM) structures is performed through Marquee, with OTC Marketplace submitting the relevant product economics and receiving the pricing results. The proposed extension enables users to initiate these existing pricing requests through natural-language queries without changing the underlying pricing methodology or trading process.
+* A Council member highlighted the opportunity to leverage existing first-line controls within GBM, including off-market trade monitoring, to identify potential pricing issues and provide feedback to product owners. The presenter agreed to explore these opportunities while reiterating that the proposed extension is limited to indicative pricing and does not change the existing trade execution process.
+* A Council member highlighted potential opportunities for collaboration with the Visual Structuring team to enhance Wealth AI’s pre-trade capabilities, including indicative pricing, scenario analysis and trade idea generation. The presenter welcomed the opportunity to explore these capabilities in the new year.
+* In response to questions regarding whether the tools used by EQS Agent are registered through the existing firmwide MCP and agent registries, the presenter explained that Wealth AI uses an explicit tool registry that restricts the agent to predefined functionality and does not permit automatic discovery of additional tools. The presenter noted that the capabilities are registered in the firmwide registries and that the Wealth AI tool registry incorporates additional controls, including citation requirements and the classification of tools as read or write actions.
+* A Council member requested that the team review its implementation against the recently updated agent specification to identify any potential gaps in component registration and ensure alignment with the firm’s inventory and default-deny approach. The presenter noted that the architecture had been reviewed with Tech Risk and agreed to engage with Platform Engineering to further assess alignment with the updated requirements.
+* The presenter explained that EQS Agent operates within users’ existing OTC Marketplace entitlements, with additional restrictions on the API endpoints accessible through Wealth AI. The presenter further noted that the agent retrieves the required pricing fields and permitted default values directly from OTC Marketplace. Where required information is missing and no permitted default is available, the agent requests additional information from the user rather than independently populating the relevant fields.
+* In response to a question regarding the evaluations performed for the proposed extension, the presenter highlighted the testing results and noted that approximately 20 question-and-answer pairs had been developed to evaluate the agent’s performance across the products in scope. The presenter explained that the evaluations were being reviewed by MRM and that the existing Wealth AI evaluation framework requires repeated execution of evaluations, with the results incorporated into the change management process.
+* In response to a question regarding whether other agents could leverage EQS Agent to facilitate trade execution through agent-to-agent communication, the presenter confirmed that the agent is restricted to explicitly defined indicative pricing functionality and does not have access to trade execution capabilities, notwithstanding that such capabilities exist within the underlying service.
+* In response to questions regarding the circumstances under which EQS Agent would be disabled, the presenter confirmed that a feature switch is available to disable the functionality. A Council member further questioned what functional monitoring indicators, beyond technical monitoring, would trigger the use of this mechanism, citing potential deviations in pricing outcomes or an increase in rejected pricing requests. The presenter explained that the underlying pricing functionality remains unchanged and that errors arising from the agent’s interpretation of natural-language requests would be expected to be identified and escalated by the experienced product specialists reviewing the indicative pricing results.
+
+The Council Secretary noted that the Tech Risk review had been completed, while MRM validation remained in progress and must be completed prior to go-live.
+
+3) askHCM – Approval of Extension
+
+The presenter provided an overview of the proposed Phase 2 extension to askHCM, directing the Council to the materials distributed. Following the initial rollout to HCM employees, Phase 2 is intended to establish askHCM as a firmwide entry point for HCM inquiries, including policy and knowledge retrieval, navigation to relevant resources, employee self-service and routing to HCM professionals. The presenter sought approval to proceed with business testing involving approximately 500 employees outside HCM, followed by a phased firmwide rollout targeted for Q1 2027.
+
+Decision: The Council conditionally approved the proposed Phase 2 extension to askHCM, subject to completion of the pre-go-live conditions.
+
+Pre-Go-Live Conditions:
+
+* Resolve all outstanding testing issues and complete the go-live readiness criteria.
+* Complete Compliance review of askHCM communications.
+
+Follow-Ups:
+
+* Participate in the assessment of whether askHCM qualifies as high risk under the Korea Basic AI Act ahead of its applicable effective date.
+* Participate in the assessment of whether askHCM qualifies as high risk under the EU AI Act ahead of its applicable effective date.
+* Provide Compliance with examples of location-specific testing failures.
+
+Key Discussion Points:
+
+* A Council member highlighted the ongoing work with Legal and Compliance to calibrate the personally identifiable information (PII) misuse safeguard, noting the potential for false positives. The Council member requested that the team’s experience with the safeguard inform the broader calibration exercise, and the presenter agreed to engage with the relevant team offline.
+* In response to a question regarding whether askHCM is specifically dependent on GS AI Assistant or could be made available through other AI platforms, the presenter explained that askHCM communicates with GS AI Assistant through standard agent-to-agent protocols and is not tightly coupled to the platform. The presenter noted that the architecture is intended to support future integration with other channels, potentially including Claude Cowork and Microsoft Teams, as the firm’s AI capabilities evolve.
+* The presenter explained that the primary architectural enhancement for Phase 2 is the ability to retrieve and summarize static HCM content, with no additional transactional capabilities being introduced beyond those approved in Phase 1. The presenter also emphasized that access to underlying HCM systems and data is governed by the end user’s existing entitlements, without privileged access being granted to the agent. Existing confirmation requirements for transactional activities would remain unchanged.
+* In response to questions regarding the lower pass rates observed for prompts containing multiple questions, the presenter explained that these tests were designed to assess the agent’s performance when presented with several unrelated inquiries within a single prompt. The presenter noted that the observed failures primarily related to the omission of responses to certain questions rather than the provision of incorrect information, and that users could submit follow-up questions to obtain the outstanding information.
+* In response to a further question regarding whether askHCM could identify prompts containing multiple unrelated questions and request that users separate their inquiries, the presenter noted that the team was continuing to refine its handling of these scenarios. The presenter acknowledged that the pass rates for these scenarios may remain below those achieved for other inquiries but considered the observed failure mode acceptable from a product perspective.
+* In response to a question regarding the relatively lower pass rates for location-specific inquiries and the potential risk of providing policy guidance applicable to an incorrect jurisdiction, the presenter noted that the availability of relevant documentation varies across locations. The presenter agreed to provide Compliance with specific examples of the observed failures to facilitate further assessment.
+* A Council member emphasized the importance of incorporating user experience into the evaluation of AI solutions, particularly as the firm expands from personal productivity and efficiency use cases to client-facing and service-delivery capabilities. Citing the existing employment verification letter process as an example, the Council member noted that providing an AI-enabled entry point to an inefficient underlying process may not materially improve the overall user experience. The Council member encouraged teams to consider redesigning underlying business processes to reduce friction and improve end-to-end service delivery.
+* In response to the comments regarding user experience, the presenter explained that planned Phase 3 enhancements would focus on re-engineering existing transactional workflows that involve multiple steps or human handoffs, with the objective of enabling more efficient end-to-end processing. The presenter further noted that the proposed business testing involving approximately 500 employees would assess both functional performance and user experience, with feedback informing the prioritization of future enhancements.
+* A Council member raised concerns regarding the potential implications of testing failures for direct policy-related inquiries, particularly given the importance of providing accurate policy guidance within a regulated institution. The presenter clarified that the relevant testing metrics assess document retrieval and ranking, rather than solely the accuracy of the generated response. For example, an evaluation may be classified as a failure where the expected source document is not ranked first, even if the appropriate document was consulted and the resulting response is accurate. The presenter explained that individual failure cases are reviewed to distinguish substantive errors from deviations against the evaluation criteria.
+* In response to a further question regarding how askHCM would respond to inquiries seeking confirmation of whether a particular action is compliant with firm policy, the presenter explained that responses include references and citations to the underlying policy documents, together with disclaimers directing users to consult the relevant policies. The Council member acknowledged the clarification regarding the nature of the testing results.
+* A Council member emphasized the importance of clearly communicating to users that prompts and chat history may be accessible outside the askHCM tool, particularly given the potential sensitivity of information entered by employees. The Council member acknowledged the team’s updates to the welcome statement to reinforce this transparency.
+* In response to questions regarding the identification and handling of sensitive employee inquiries, including the associated testing and expected responses, the presenter explained that askHCM is designed to direct employees to appropriate HCM professionals where human intervention is warranted. The presenter highlighted three scenarios in which employees would be directed to human support:
+    * Inquiries that are inherently sensitive and more appropriately addressed through direct engagement with HCM professionals, even where relevant written guidance is available.
+    * Inquiries where the user’s tone indicates frustration, distress or other negative emotions, warranting a transition to human support.
+    * Inquiries where the user explicitly requests to speak with an HCM professional.
+    The presenter explained that, depending on the nature of the inquiry, users may be connected to an HCM professional within the chat interface or directed to the appropriate HCM support channel outside the platform.
+
+The Council Secretary summarized the pre-go-live conditions and follow-ups raised by Compliance. An MRM representative clarified that askHCM is a Tier 3 model and that notification of the proposed changes was sufficient under the applicable model governance requirements. MRM would assess the changes through its annual review process within the applicable one-year period, rather than requiring independent model validation prior to go-live.
+
+4) Argus – Approval
+
+The presenter provided an overview of Argus, an AI-enabled surveillance designed to identify recurring business processes supported by Generative AI that have not been registered in the AirHub inventory, directing the Council to the materials distributed. The surveillance identifies recurring prompts, assesses whether they relate to business decision-making and compares them against registered use cases, with potential exceptions flagged for Compliance review. The initial rollout will cover GS AI Assistant, with subsequent extensions to other firmwide AI platforms.
+
+Decision: The Council approved the proposed use case, as outlined in the materials.
+
+Follow-Ups:
+
+* Participate in the assessment of whether Argus qualifies as high risk under the Korea Basic AI Act ahead of its applicable effective date.
+* Participate in the assessment of whether Argus qualifies as high risk under the EU AI Act ahead of its applicable effective date.
+
+Key Discussion Points:
+
+* The presenter explained that the initial surveillance would focus on high-frequency prompts, including prompts used repeatedly or by multiple users within the same department over a two-week period. Potential exceptions would be reviewed by Compliance Surveillance to determine whether the prompts relate to recurring business processes and whether a corresponding use case exists in AirHub. Initial findings would be reported thematically to divisional Compliance leads in January 2027 to support inventory remediation and further refinement of the surveillance, with subsequent plans to introduce individual follow-up where appropriate.
+* In response to a question regarding the effectiveness of matching user prompts against AirHub entries, given that the inventory requires use case descriptions rather than the underlying prompt language, the presenter acknowledged that certain existing inventory descriptions are high-level and may not contain sufficient detail to facilitate accurate matching. The presenter noted that this limitation informed the decision to initially report findings thematically rather than immediately pursue individual outcomes. The presenter further explained that the model identifies the underlying actions described in both user prompts and registered use cases to assess whether they correspond, with supporting evidence provided for Compliance review.
+* In response to a further question regarding the ability to distinguish personal productivity activities from recurring business processes, the presenter explained that the classification is informed by the Firmwide AI Policy and examples of personal productivity and business use cases. The initial focus on high-frequency prompts is intended to identify activities that are more likely to constitute recurring business processes. As the surveillance matures and the distinction between these activities becomes clearer, the team intends to expand coverage by reassessing the thresholds for prompt frequency and the number of users.
+* A Council member highlighted the potential to leverage additional session-level metadata to improve the signal-to-noise ratio and support identification of business-related activities beyond the content of individual prompts. The Council member noted that further analysis would be undertaken with the team to explore opportunities to enhance the surveillance without delaying the initial rollout.
+* In response to questions regarding whether the existing GS AI Assistant prompt library is used to distinguish personal productivity prompts from business-related prompts, the presenter explained that the prompt library is not currently linked to the AirHub inventory, limiting the ability to associate individual prompts with registered business use cases. The Council discussed the potential to establish this linkage and leverage information from the existing prompt library and its associated governance workflow to improve the effectiveness of the surveillance. A Council member noted that these enhancements should not delay implementation of the initial control.
+* In response to a question from the Council Chairperson regarding the prioritization of GS AI Assistant over M365 Copilot for the initial rollout, the presenter explained that the relevant M365 Copilot data is not yet available within the firm’s Lakehouse environment. The presenter noted that work was ongoing with the relevant Engineering teams to make this data available in Q1 2027. In the interim, the team was exploring the use of Microsoft Purview as a tactical control to identify potentially unregistered business use cases within M365 Copilot, recognizing that it may not provide the same capabilities as the proposed surveillance. The Council Chairperson expressed support for this interim approach.
+* In response to a question from the Council Chairperson regarding the volume of prompts within GS AI Assistant, a Council member noted that approximately 1,500 prompts had been registered in the prompt library across divisions, with the number of published and shared prompts in the low hundreds.
+* In response to a further question regarding whether prompts within the existing prompt library are used in the current classification process, the presenter clarified that the model relies on the Firmwide AI Policy, examples of personal productivity and business use cases, and user-tagged examples, rather than prompts stored in the existing prompt library. The presenter acknowledged the limitations associated with the absence of a linkage between the prompt library and AirHub, including the potential for false positive alerts and additional manual review. However, the presenter noted that testing indicated sufficient effectiveness to support implementation of the initial surveillance.
+* In response to a question from the Council Chairperson regarding the findings observed during testing, the presenter explained that the evaluations covered both the classification of recurring business activities and the matching of prompts against registered use cases. Approximately 3,000 user-tagged prompts were leveraged for testing, with the presenter highlighting high precision and recall across the evaluated capabilities. The presenter provided examples of potentially unregistered recurring business processes identified during testing, including source-of-wealth analysis, extraction of information from trust agreements and KYC documentation, and credit analysis. The presenter also highlighted instances of potentially prohibited AI usage, including the use of AI to answer Compliance training assessments, which may warrant individual conduct-related follow-up.
+* A Compliance representative noted that assessments would be required to determine whether Argus qualifies as high risk under the Korea Basic AI Act and the EU AI Act. The representative highlighted the potential applicability of the EU AI Act high-risk classification, particularly given that surveillance outcomes may result in individual conduct-related actions, and noted the more immediate timing of the Korea Basic AI Act assessment. A Council member questioned the potential applicability of the EU AI Act high-risk classification, given that the primary objective of the surveillance is to identify use cases requiring registration rather than to assess employee conduct. The presenter confirmed that identifying unregistered recurring business processes is the overarching purpose of the surveillance, and the relevant parties agreed to discuss the classification further offline.
+* A Privacy representative provided an update on the privacy assessment performed for Argus, noting that a Data Protection Impact Assessment and a Legitimate Interests Assessment had been completed. The representative highlighted the privacy controls developed with the business, including purpose limitation, restrictions on employee profiling and secondary use of information, transparency and mechanisms for challenge. While the inherent privacy risk was assessed as high, the representative noted that implementation of the identified controls was expected to reduce the residual privacy risk below high for the defined initial scope.
+
+The Council Secretary noted that the outstanding Privacy Compliance review must be completed prior to go-live. The presenter confirmed that the Tech Risk review had been completed, and it was noted that the model was expected to go live under an MRM waiver. A control-side representative requested that testing data be provided for future extensions to additional AI platforms, which would be addressed through the applicable change management process.
+
+5) Firmwide Policy on Artificial Intelligence Implementation Update – Discussion
+
+The Council Secretary directed the Council to the materials distributed, which provided an update on implementation of the enhanced Firmwide Policy on Artificial Intelligence, including the inventory requirements for recurring business processes and access restrictions for agentic coding tools.
+
+The Council Secretary highlighted that a very limited number of exceptions to the access requirements for agentic coding tools had been granted by the relevant Engineering leadership in accordance with the Firmwide Standard on Artificial Intelligence. The review of these exceptions also informed proposed amendments to the definition of a Qualified Engineer within the Standard, as outlined under Administrative Items.
+
+6) Administrative Items
+
+Approval of Proposed Changes to the Firmwide Standard on Artificial Intelligence
+
+The Council Secretary presented proposed changes to the Firmwide Standard on Artificial Intelligence, directing the Council to the redlined Standard included in the materials.
+
+The proposed changes expand the definition of a Qualified Engineer to include:
+
+* Divisional Engineering leadership.
+* Designated second- and third-line-of-defense teams responsible for oversight of coding activities, including MRM, E-Trading Software Controls, and designated teams within Operational Risk and Internal Audit.
+
+The Council Secretary explained that the proposed amendments were agreed with the relevant Engineering leadership following a review of the existing access requirements and associated exceptions.
+
+In response to a question regarding when the revised requirements would be enforced, given the existing technical controls governing access to agentic coding tools, the Council Secretary noted that engagement with the relevant Engineering teams was already underway and that certain changes had been implemented. The Council Secretary explained that the relevant Engineering leadership had already agreed to the expanded scope and that the preference was to codify the revised eligibility criteria in the Standard rather than manage access through individual exceptions.
+
+Decision: The Council approved the proposed changes to the Firmwide Standard on Artificial Intelligence.
+
+Pre-go-live conditions and follow-up tracker
+
+I identified two formal pre-go-live conditions and six follow-up actions across the three use cases.
+
+Use case	Type	Action
+Wealth AI – EQS Agent	Follow-up	Engage with Platform Engineering on component registration and alignment with the updated agent specification.
+askHCM	Pre-go-live	Resolve outstanding testing issues and complete go-live readiness criteria.
+askHCM	Pre-go-live	Complete Compliance review of askHCM communications.
+askHCM	Follow-up	Assess high-risk classification under the Korea Basic AI Act.
+askHCM	Follow-up	Assess high-risk classification under the EU AI Act.
+askHCM	Follow-up	Provide Compliance with examples of location-specific testing failures.
+Argus	Follow-up	Assess high-risk classification under the Korea Basic AI Act.
+Argus	Follow-up	Assess high-risk classification under the EU AI Act.
+
+Independent control-side review status
+
+Use case	Tech Risk	MRM	Other
+Wealth AI – EQS Agent	Complete	Validation in progress; required before go-live	—
+askHCM	Not explicitly discussed	Tier 3; notification sufficient, with assessment through annual review	Compliance conditions outstanding
+Argus	Complete	Planned go-live under waiver	Privacy Compliance review outstanding
+
+Important drafting considerations
+
+I have deliberately preserved the following distinctions in the minutes.
+
+Topic	Treatment in the minutes
+Wealth AI pricing	Distinguished the generation of pricing requests from the underlying pricing calculation and trade execution.
+Wealth AI functional monitoring	Captured Alexis’s question regarding what would trigger the kill switch, rather than simply recording that a kill switch exists.
+Wealth AI follow-up	Recorded only the Platform Engineering engagement as the formal follow-up.
+askHCM testing	Distinguished document retrieval and ranking failures from incorrect AI-generated responses.
+askHCM user experience	Retained Daniel’s substantive challenge regarding the redesign of inefficient underlying business processes, rather than simply introducing an AI interface.
+askHCM MRM	Did not include model validation as a pre-go-live requirement, consistent with Bo’s clarification regarding Tier 3 governance.
+Argus inventory matching	Captured the limitations of matching actual prompts against high-level AirHub descriptions.
+Argus prompt library	Distinguished existing surveillance functionality from potential future integration with the prompt library.
+Argus EU AI Act	Did not conclude that Argus qualifies as high risk, given the different views expressed during the meeting.
+Argus privacy review	Recorded completion of Privacy Compliance review as an outstanding prerequisite rather than an additional formal AIRCC condition.
+AI Standard changes	Distinguished implementation of technical access controls from formal approval of the revised Qualified Engineer definition.
+
+Items to confirm before finalizing
+
+* Wealth AI evaluation results: Scores of 0.96 and 0.95 were mentioned, but the precise metrics were unclear. I have therefore not included these numerical results.
+* Argus testing: Exact precision and recall figures were not stated in the discussion.
+* Argus thematic reporting: The precise title of the divisional recipients should be confirmed.
+* AI Standard implementation: Caroline indicated that certain technical changes had already been implemented. I have avoided stating that all relevant technical controls have been updated.
+
+Two additional scope details from the materials are worth retaining if the minutes need to document the full approval parameters: Argus’s geographical coverage excludes China, and EQS Agent pricing requests must be identified as AI-generated within OTC Marketplace prior to go-live, in accordance with the US Legal requirement. Neither was separately designated as a formal AIRCC condition during the closing discussion.
+
+CRO AI Updates
+
+Following our established CRO reporting style, I have kept the descriptions short, focused on the intended users and business purpose, and avoided unnecessary technical details.
+
+AIRCC approved
+
+* EQS Agent, an extension to Wealth AI – Content Copilot (AWM), used by Cross Markets and Equity Structuring teams to obtain indicative pricing for selected OTC equity products through natural-language requests.
+* Phase 2 of askHCM (HCM, Tier 3), expanding the HCM chatbot firmwide to support employee policy inquiries, self-service transactions and access to relevant HCM resources and support.
+* Argus (Compliance), an AI-enabled surveillance used to identify recurring business processes leveraging Generative AI that have not been registered in the AirHub inventory.
+
+Model validation is in progress for EQS Agent. Argus is expected to go live under an MRM waiver, while askHCM will be assessed through the Tier 3 annual review process.
+
+Firmwide AI Policy Implementation
+
+* AIRCC approved changes to the Firmwide Standard on Artificial Intelligence to expand the definition of a Qualified Engineer to include divisional Engineering leadership and designated second- and third-line teams responsible for oversight of coding activities, enabling access to agentic coding tools.
+
+I have omitted the model tiers for EQS Agent and Argus because they were not explicitly confirmed. For the policy implementation update, I have focused on the substantive change approved by AIRCC rather than repeating the broader implementation background.
+
+
+
 MRM AI Initiatives
 
 * MRM released a new pilot version of ValDoc Assistant, extending its capabilities from drafting new validation documents to updating existing documents.
