@@ -1,3 +1,30 @@
+AIRCC approved
+
+* EQS Agent, an extension to Wealth AI – Content Copilot (AWM), used by Cross Markets and Equity Structuring teams to obtain indicative pricing for selected OTC equity products through natural-language requests.
+    * Phased rollout to approximately 85 users, starting with a 15-user production pilot. The scope excludes trade execution and access by advisor teams.
+    * Follow-up to engage with Platform Engineering on component registration and alignment with the updated agent specification.
+    * Model validation is in progress and must be completed prior to go-live.
+* Phase 2 of askHCM (HCM, Tier 3), expanding the HCM chatbot firmwide to support employee policy inquiries, self-service transactions, and access to relevant HCM resources and support.
+    * Business testing with approximately 500 employees outside HCM, followed by a phased firmwide rollout in Q1 2027.
+    * Pre-go-live conditions include resolution of outstanding testing issues, completion of go-live readiness criteria and Compliance review of user communications.
+    * MRM notification has been completed, with the changes to be assessed through the annual review process.
+* Argus (Compliance), an AI-enabled surveillance used by Compliance Surveillance to identify recurring business processes leveraging Generative AI that have not been registered in AirHub.
+    * Initial rollout covers GS AI Assistant, with subsequent expansion to other AI platforms, including M365 Copilot.
+    * Privacy Compliance review must be completed prior to go-live.
+    * The model is expected to go live under an MRM waiver.
+* Both askHCM and Argus are subject to follow-up assessments of high-risk classification under the Korea Basic AI Act and the EU AI Act.
+
+Firmwide AI Policy Implementation
+
+* AIRCC received an update on the implementation of AI inventory requirements and access restrictions for agentic coding tools, with a limited number of access exceptions granted to date.
+* AIRCC approved changes to the Firmwide Standard on Artificial Intelligence to expand the definition of a Qualified Engineer to include divisional Engineering leadership and designated second- and third-line teams responsible for oversight of coding activities, including MRM, E-Trading Software Controls, Operational Risk and Internal Audit.
+
+I have consolidated the common regulatory classification follow-ups for askHCM and Argus to avoid repetition, while retaining their respective pre-go-live requirements and MRM validation arrangements. Model tiers for EQS Agent and Argus remain unspecified because they were not confirmed during the meeting.
+
+
+
+
+
 For the December 15 AIRCC meeting, I have applied our established drafting conventions, particularly:
 
 * Frequent and natural use of “In response to a question regarding…” to capture Council questions and substantive responses.
