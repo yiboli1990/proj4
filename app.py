@@ -1,3 +1,79 @@
+I would make the following changes to address Caroline’s comments, particularly emphasizing the quality and consistency of validation documentation rather than potential time savings, and distinguishing the specific high- and medium-severity findings for Liquidity Review AI.
+
+1. Revised CRO update
+
+MRM AI Initiatives
+
+* MRM released a new pilot version of ValDoc Assistant (MRM Validation Document Drafter), expanding its capabilities from drafting new validation documents to updating existing documents.
+    * The enhancement is intended to help maintain the quality, consistency and currency of validation documentation by facilitating updates following model changes, new validation analysis and findings.
+    * The initial pilot is limited to MRM Managers and Product Leads, with broader rollout across MRM targeted for January 2027.
+
+AI Risk and Controls Council (AIRCC)
+
+AIRCC approved:
+
+* Claude Cowork (Engineering, AI Platform), an agentic AI tool designed to assist non-developers with multi-step productivity tasks, including information analysis and content creation, for an initial rollout to 200 business users.
+
+Model Validation Activities
+
+MRM approved:
+
+* Pia External (AWM, Tier 2), an agentic AI model providing third-party wealth advisors with access to AWM’s existing portfolio analysis tools.
+    * MRM’s independent testing drove enhancements that reduced the rate of incorrect factual statements from 5% to 1–2% and reduced out-of-scope responses relating to tax and retirement advice to levels accepted by Legal and Compliance.
+    * Initial rollout is limited to two US registered investment adviser (RIA) firms covering 30–40 users, with broader rollout planned for January 2027, subject to further MRM review and confirmation from Legal and Compliance. [TBU – additional AIRCC/ARC approval requirements.]
+* Risk Insights Agentic Models (The Core Eng, Tier 2), developed as part of the OneGS 3.0 ERM workstream for use by Liquidity, Market and Credit Risk specialists to retrieve and explain changes in risk metrics.
+    * All high-severity findings identified by MRM, primarily relating to data handling, accuracy of risk metrics, data access controls and agent memory, were remediated prior to approval.
+    * Outstanding medium-severity findings relate to accuracy and consistency of model outputs, disclosure of limitations to users, reconciliation with official risk metrics, and enhancements to testing and ongoing monitoring.
+* Liquidity Review AI (The Core Eng, Tier 2), an agentic AI model used by the Liquidity Analytics team to automate the daily review and explanation of changes in DESCIFR modeled liquidity outflows (MLO) following its migration to the Liquidity Metrics Platform (LMP).
+    * All five high-severity findings identified by MRM relating to data handling, data access controls, model testing, change controls and incorrect treatment of incremental initial margin were remediated prior to approval.
+    * Outstanding medium-severity findings relate to operational limitations, interpretation of sign conventions, data timeliness, backtesting, documentation and ongoing monitoring.
+
+2. Proposed responses to Caroline’s comments
+
+ValDoc Assistant – Is this the MRM Validation Document Drafter?
+
+This is an enhancement to the existing MRM validation document drafting application, extending its capabilities to updating existing validation documents rather than just drafting new ones. I will confirm the AirHub use case ID.
+
+The description appears to match the use case Caroline linked, but the ID needs confirmation.
+
+ValDoc Assistant – Documentation quality and number of pages
+
+Agreed. The ability to incrementally update existing validation documents should also help address documentation staleness and inconsistencies, areas where we have previously received regulatory and IA feedback. I have revised the wording to emphasize documentation quality and maintenance rather than time savings. I will check whether we have an estimate of the total number of pages across our validation documents.
+
+If the page count is available, we could add a bullet to demonstrate the scale of the initiative:
+
+- The enhancement will support the maintenance of existing validation documentation, which currently comprises approximately X documents totaling X pages.
+
+Liquidity Review AI – How does it complement the LMP migration?
+
+While the LMP migration reimplements the underlying liquidity risk calculations in Python, Liquidity Review AI supports the subsequent daily checkout process by generating explanations of changes in DESCIFR MLO for review and sign-off by the Liquidity Analytics team. I have clarified this in the update.
+
+Liquidity Review AI – Accuracy of risk explanations appearing under both severity levels
+
+The high-severity finding specifically related to the incorrect treatment of incremental initial margin, while the outstanding medium-severity finding relates to the incorrect interpretation of sign conventions for certain drivers. I have updated the wording to distinguish the two.
+
+Pia External – AIRCC/ARC requirements for broader rollout
+
+I will confirm whether the planned broader rollout also requires further AIRCC or ARC approval, in addition to MRM review and confirmation from Legal and Compliance.
+
+The validation summary does not explicitly specify the AIRCC or ARC requirements, so I would confirm this with the relevant team.
+
+3. One additional point to verify
+
+The current draft refers to ten high-severity findings for the Risk Insights Agentic Models. However, the validation materials you previously provided identified:
+
+Model	High-severity findings
+Risk Insights – Market	6
+Risk Insights – Credit	5
+Risk Insights – Liquidity	5
+Total	16
+
+I have temporarily used “All high-severity findings” in the revised draft until we reconcile the count. If 16 is confirmed, I would retain the number, as it demonstrates the extent of the improvements driven by MRM’s independent validation.
+
+
+
+
+
 * Pia External (AWM, Tier 2), an agentic AI model providing third-party wealth advisors with access to AWM’s existing portfolio analysis tools.
     * MRM’s independent testing drove enhancements that reduced the rate of incorrect factual statements from 5% to 1–2% and reduced out-of-scope responses relating to tax and retirement advice to levels accepted by Legal and Compliance.
     * Initial rollout is limited to two US registered investment adviser (RIA) firms covering 30–40 users, with broader rollout planned for January 2027, subject to further MRM review and confirmation from Legal and Compliance.
