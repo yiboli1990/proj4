@@ -1,4 +1,31 @@
-        The enhancement is intended to improve the quality, consistency and timeliness of validation documentation while reducing the time validators spend on documentation updates.
+Basel Capital Rules Implementation – Meeting Summary
+
+FRTB – Market Risk
+
+* Following the completion of key FRTB-SA validation milestones, the focus has shifted to IMA and FRB implementation.
+* Validation of the equity and municipal spread model changes has been completed, covering both GSI and FRB implementation. Validation of the inflation and volatility skew-related changes is progressing, with completion expected in early January.
+* The IMA capital model has been partially approved by developers, with two of the three pending model changes submitted to MRM for validation.
+* Approximately 20–30 findings are due for remediation in mid-February, with only one submitted to MRM to date. The original plan to stagger remediation submissions has not materialized, creating potential timeline pressure.
+
+FRB – Credit Risk and CVA
+
+* Following the issuance of the Basel III final rule, developers are reconsidering the implementation approach given the removal of the anticipated parallel-run transition period and the planned switch in 2028.
+* For DRC, developers are considering retaining existing Basel III model inventory entries and incorporating B3F-related enhancements as model changes, rather than maintaining separate entries. Development is targeted for Q3 2027.
+* FRB CVA validation has not yet commenced but is expected to be largely incremental to the completed PRA validation, with limited additional validation effort anticipated. The tentative Q1 2027 timeline remains to be confirmed.
+
+Key Follow-ups
+
+* Monitor outstanding IMA finding remediation submissions against the mid-February deadline.
+* Confirm FRB DRC and CVA development and validation timelines with developers.
+* Update the consolidated tracker to reflect the latest progress and revised implementation approach.
+
+Note: Some model names were unclear in the transcript, particularly those relating to spreads and volatility skew. These should be confirmed against the tracker before broader circulation.
+
+
+
+
+
+The enhancement is intended to improve the quality, consistency and timeliness of validation documentation while reducing the time validators spend on documentation updates.
     * This supports the maintenance of approximately [X] pages of validation documentation across the firm’s inventory of 3,000+ models.
     * The initial pilot is limited to MRM Managers and Product Leads, with broader rollout across MRM targeted for January 2027
 
