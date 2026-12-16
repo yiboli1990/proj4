@@ -1,3 +1,9 @@
+- Pending pre-go-live requirements include completion of Tech Risk review, including penetration testing, and addressing ARC follow-ups relating to jurisdiction-specific usage restrictions, service continuity, and data processing and retention controls.
+
+
+
+
+
 Basel Capital Rules Implementation – Meeting Summary
 
 FRTB – Market Risk
