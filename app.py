@@ -1,3 +1,49 @@
+Decision: AIRCC approved the extension of Asset Servicing Doc Miner to support four deterministic workflow phases covering client servicing, claims process automation, exception analysis and dashboard analytics.
+
+Key Discussion Points:
+
+- In response to a question regarding changes from the previously approved use case, the presenter clarified that the original approval covered information extraction, matching incoming claims information against internal data and updating the corresponding work items. The existing functionality remains in production, with the proposed extension introducing a common deterministic workflow architecture across the four phases.
+
+- In response to a question regarding whether the solution would be involved in registering asset servicing events, the presenter clarified that the solution leverages existing data that has been subject to established controls to perform analysis and generate insights, without creating new asset servicing events or modifying the underlying data in the systems of record.
+
+- In response to a question regarding access through GS AI Assistant, the presenter clarified that GS AI Assistant serves as an interface for entitled users to submit queries. In addition to Permit-based entitlements, workflow-level access controls restrict users to the specific workflows they are authorized to access.
+
+- In response to a question regarding the rationale for using two LLMs, the presenter explained that Claude Opus demonstrated stronger capabilities in workflow selection and reasoning, while Gemini was selected for generating more concise and readable responses for Operations users. 
+
+- In response to questions regarding the potential impact of prompt injection, the presenter highlighted the authorization and workflow selection controls enforced by the coordinator agent, the deterministic nature of the subsequent workflow steps, and the confidence thresholds applied to generated responses. All outputs remain subject to human review.
+
+- In response to questions regarding the controls over generated client responses, the presenter confirmed that the solution returns draft responses to Salesforce, together with confidence scores, for users to review, amend and send manually. The solution does not have the ability to independently send communications.
+
+- In response to questions regarding the reliability of LLM-generated confidence scores and potential deterioration in model performance, the presenter explained that the scores incorporate assessments of completeness and correctness but are not independently recalculated through a separate grading algorithm. Operations users are required to review responses irrespective of the confidence score and can provide feedback, including accuracy assessments and expected responses, through a monitoring console to facilitate the identification and remediation of performance issues.
+
+- In response to a question regarding the pre-go-live testing thresholds, the presenter confirmed that go-live readiness is assessed at the individual workflow level, taking into account testing coverage and confidence scores. A confidence threshold of 70% was deemed acceptable for the client servicing phase, with higher thresholds expected for other workflows.
+
+
+
+
+2. ChatBPC – Approval
+Presenter: Fernando Cela Diaz
+
+Decision: AIRCC considered the extension of ChatBPC to divisional CFO teams and, subsequently, the underlying AI-Assisted Analysis (A3) framework to select Strats and subject-matter experts within The Core, excluding BPC modules
+
+Key Discussion Points:
+
+- In response to a question regarding data entitlements as access is expanded to divisional CFO teams, the presenter explained that BPC data is currently segregated at the divisional level through Permit-based entitlements, while access to additional data retrieved directly from Lakehouse is governed by existing granular data entitlements. A planned migration of the BPC data cache to Lakehouse will enable more granular entitlement controls.
+
+- In response to questions regarding the solution's ability to modify underlying planning data, the presenter confirmed that ChatBPC is limited to analytical and reporting capabilities and cannot input, modify or overwrite information in Anaplan. Anaplan remains the system of record for business planning.
+
+- In response to a question regarding the accuracy of the anomaly detection functionality, the presenter provided examples from the October BPC planning cycle where ChatBPC identified anomalies in granular planning submissions that had not been readily apparent through existing aggregate-level reviews. The presenter noted that the identified anomalies were verified against the underlying Anaplan submissions and discussed with the relevant planning teams.
+
+- In response to questions regarding the responsibilities of users following the identification of anomalies, the presenter confirmed that divisional CFO teams would use ChatBPC to identify potential errors and communicate them to the relevant teams. Any amendments to planning submissions would continue to be performed by appropriately entitled users directly within Anaplan, subject to existing cell-level entitlement controls.
+
+- Tech Risk highlighted outstanding high-risk findings, including those related to migration to the AgentCore runtime and encryption of internal application connectivity. The presenter indicated that the encryption issue should have been remediated and that the runtime migration was planned for January 2027, ahead of go-live.
+
+- The Council Secretary noted that the model had been up-tiered and that model validation remained in progress. Completion of model validation, resolution of all high-risk Tech Risk findings and completion of ARR and ORR are required prior to go-live.
+
+
+
+
+
 - Pending pre-go-live requirements include completion of Tech Risk review, including penetration testing, and addressing ARC follow-ups relating to jurisdiction-specific usage restrictions, service continuity, and data processing and retention controls.
 
 
