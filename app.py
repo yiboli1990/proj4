@@ -1,3 +1,6 @@
+Pre-go-live Conditions:
+
+- Resolve all outstanding high-risk Tech Risk findings prior to go-live. (Owner: Fernando Cela Diaz; Control-side Contact: Elton Nyema)
 Decision: AIRCC approved the extension of Asset Servicing Doc Miner to support four deterministic workflow phases covering client servicing, claims process automation, exception analysis and dashboard analytics.
 
 Key Discussion Points:
